@@ -1,0 +1,38 @@
+# Keywords: test_scrump.py
+
+**Total:** 34
+
+- test_prescrump_A_B_join
+- test_prescrump_A_B_join_KNN
+- test_prescrump_A_B_join_larger_window
+- test_prescrump_A_B_join_larger_window_m_5_k_5
+- test_prescrump_A_B_join_swap
+- test_prescrump_self_join
+- test_prescrump_self_join_KNN
+- test_prescrump_self_join_KNN_no_overlap
+- test_prescrump_self_join_larger_window
+- test_prescrump_self_join_larger_window_m_5_k_5
+- test_prescrump_self_join_larger_window_m_5_k_5_with_isconstant
+- test_prescrump_self_join_with_isconstant
+- test_scrump_A_B_join
+- test_scrump_A_B_join_KNN
+- test_scrump_A_B_join_full
+- test_scrump_A_B_join_full_swap
+- test_scrump_A_B_join_swap
+- test_scrump_constant_subsequence_self_join
+- test_scrump_identical_subsequence_self_join
+- test_scrump_int_input
+- test_scrump_nan_inf_self_join
+- test_scrump_nan_zero_mean_self_join
+- test_scrump_plus_plus_A_B_join
+- test_scrump_plus_plus_A_B_join_full
+- test_scrump_plus_plus_A_B_join_full_swap
+- test_scrump_plus_plus_self_join
+- test_scrump_plus_plus_self_join_KNN
+- test_scrump_plus_plus_self_join_full
+- test_scrump_self_join
+- test_scrump_self_join_KNN
+- test_scrump_self_join_full
+- test_scrump_self_join_full_larger_window
+- test_scrump_self_join_larger_window
+- test_scrump_self_join_with_isconstant

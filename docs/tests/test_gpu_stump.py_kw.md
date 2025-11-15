@@ -1,0 +1,21 @@
+# Keywords: test_gpu_stump.py
+
+**Total:** 17
+
+- test_gpu_stump_A_B_join
+- test_gpu_stump_A_B_join_KNN
+- test_gpu_stump_constant_subsequence_self_join
+- test_gpu_stump_identical_subsequence_A_B_join
+- test_gpu_stump_identical_subsequence_self_join
+- test_gpu_stump_int_input
+- test_gpu_stump_nan_inf_A_B_join
+- test_gpu_stump_nan_inf_self_join
+- test_gpu_stump_nan_zero_mean_self_join
+- test_gpu_stump_one_constant_subsequence_A_B_join
+- test_gpu_stump_self_join
+- test_gpu_stump_self_join_KNN
+- test_gpu_stump_self_join_custom_isconstant
+- test_gpu_stump_self_join_larger_window
+- test_gpu_stump_two_constant_subsequences_A_B_join
+- test_parallel_gpu_stump_A_B_join
+- test_parallel_gpu_stump_self_join

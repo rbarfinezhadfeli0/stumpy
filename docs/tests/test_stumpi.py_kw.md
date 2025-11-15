@@ -1,0 +1,21 @@
+# Keywords: test_stumpi.py
+
+**Total:** 17
+
+- test_stumpi_constant_subsequence_self_join
+- test_stumpi_constant_subsequence_self_join_egress
+- test_stumpi_identical_subsequence_self_join
+- test_stumpi_identical_subsequence_self_join_egress
+- test_stumpi_init_nan_inf_self_join
+- test_stumpi_init_nan_inf_self_join_egress
+- test_stumpi_int_input
+- test_stumpi_profile_index_match
+- test_stumpi_self_join
+- test_stumpi_self_join_KNN
+- test_stumpi_self_join_egress
+- test_stumpi_self_join_egress_KNN
+- test_stumpi_self_join_egress_passing_mp
+- test_stumpi_self_join_egress_with_isconstant
+- test_stumpi_self_join_with_isconstant
+- test_stumpi_stream_nan_inf_self_join
+- test_stumpi_stream_nan_inf_self_join_egress

@@ -1,0 +1,18 @@
+# Keywords: test_mstumped.py
+
+**Total:** 14
+
+- dask_cluster
+- test_mstumped
+- test_mstumped_constant_subsequence_self_join
+- test_mstumped_df
+- test_mstumped_discords
+- test_mstumped_identical_subsequence_self_join
+- test_mstumped_include
+- test_mstumped_include_discords
+- test_mstumped_int_input
+- test_mstumped_one_subsequence_inf_self_join_all_dimensions
+- test_mstumped_one_subsequence_inf_self_join_first_dimension
+- test_mstumped_one_subsequence_nan_self_join_all_dimensions
+- test_mstumped_one_subsequence_nan_self_join_first_dimension
+- test_mstumped_with_isconstant

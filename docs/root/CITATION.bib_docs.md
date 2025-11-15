@@ -1,0 +1,20 @@
+# Documentation: CITATION.bib
+
+**File Path:** `CITATION.bib`  
+**Size:** 273 bytes  
+**Lines:** 10
+
+## Source Code
+
+```bib
+@article{law2019stumpy,
+  author  = {Law, Sean M.},
+  title   = {{STUMPY: A Powerful and Scalable Python Library for Time Series Data Mining}},
+  journal = {{The Journal of Open Source Software}},
+  volume  = {4},
+  number  = {39},
+  pages   = {1504},
+  year    = {2019}
+}
+
+```

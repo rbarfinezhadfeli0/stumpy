@@ -1,0 +1,56 @@
+# Index: tests
+
+**Path:** `tests`
+
+## Files
+
+- [naive.py](./naive.py_docs.md)
+- [test_aamp.py](./test_aamp.py_docs.md)
+- [test_aamp_mmotifs.py](./test_aamp_mmotifs.py_docs.md)
+- [test_aamp_motifs.py](./test_aamp_motifs.py_docs.md)
+- [test_aamp_ostinato.py](./test_aamp_ostinato.py_docs.md)
+- [test_aamp_stimp.py](./test_aamp_stimp.py_docs.md)
+- [test_aampdist.py](./test_aampdist.py_docs.md)
+- [test_aampdist_snippets.py](./test_aampdist_snippets.py_docs.md)
+- [test_aamped.py](./test_aamped.py_docs.md)
+- [test_aampi.py](./test_aampi.py_docs.md)
+- [test_cache.py](./test_cache.py_docs.md)
+- [test_chains.py](./test_chains.py_docs.md)
+- [test_config.py](./test_config.py_docs.md)
+- [test_core.py](./test_core.py_docs.md)
+- [test_fastmath.py](./test_fastmath.py_docs.md)
+- [test_floss.py](./test_floss.py_docs.md)
+- [test_gpu_aamp.py](./test_gpu_aamp.py_docs.md)
+- [test_gpu_aamp_ostinato.py](./test_gpu_aamp_ostinato.py_docs.md)
+- [test_gpu_aamp_stimp.py](./test_gpu_aamp_stimp.py_docs.md)
+- [test_gpu_aampdist.py](./test_gpu_aampdist.py_docs.md)
+- [test_gpu_mpdist.py](./test_gpu_mpdist.py_docs.md)
+- [test_gpu_ostinato.py](./test_gpu_ostinato.py_docs.md)
+- [test_gpu_stimp.py](./test_gpu_stimp.py_docs.md)
+- [test_gpu_stump.py](./test_gpu_stump.py_docs.md)
+- [test_maamp.py](./test_maamp.py_docs.md)
+- [test_maamped.py](./test_maamped.py_docs.md)
+- [test_mmotifs.py](./test_mmotifs.py_docs.md)
+- [test_mmparray.py](./test_mmparray.py_docs.md)
+- [test_motifs.py](./test_motifs.py_docs.md)
+- [test_mparray.py](./test_mparray.py_docs.md)
+- [test_mpdist.py](./test_mpdist.py_docs.md)
+- [test_mstump.py](./test_mstump.py_docs.md)
+- [test_mstumped.py](./test_mstumped.py_docs.md)
+- [test_non_normalized_decorator.py](./test_non_normalized_decorator.py_docs.md)
+- [test_ostinato.py](./test_ostinato.py_docs.md)
+- [test_precision.py](./test_precision.py_docs.md)
+- [test_ray.py](./test_ray.py_docs.md)
+- [test_scraamp.py](./test_scraamp.py_docs.md)
+- [test_scrump.py](./test_scrump.py_docs.md)
+- [test_snippets.py](./test_snippets.py_docs.md)
+- [test_stamp.py](./test_stamp.py_docs.md)
+- [test_stimp.py](./test_stimp.py_docs.md)
+- [test_stomp.py](./test_stomp.py_docs.md)
+- [test_stump.py](./test_stump.py_docs.md)
+- [test_stumped.py](./test_stumped.py_docs.md)
+- [test_stumpi.py](./test_stumpi.py_docs.md)
+
+
+**Total Files:** 46  
+**Total Subfolders:** 0

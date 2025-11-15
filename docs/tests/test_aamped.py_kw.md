@@ -1,0 +1,35 @@
+# Keywords: test_aamped.py
+
+**Total:** 31
+
+- dask_cluster
+- test_aamp_int_input
+- test_aamped_A_B_join
+- test_aamped_A_B_join_KNN
+- test_aamped_A_B_join_df
+- test_aamped_identical_subsequence_A_B_join
+- test_aamped_identical_subsequence_self_join
+- test_aamped_nan_zero_mean_self_join
+- test_aamped_one_constant_subsequence_A_B_join
+- test_aamped_one_constant_subsequence_A_B_join_df
+- test_aamped_one_constant_subsequence_A_B_join_df_swap
+- test_aamped_one_constant_subsequence_A_B_join_swap
+- test_aamped_one_constant_subsequence_self_join
+- test_aamped_one_constant_subsequence_self_join_df
+- test_aamped_one_subsequence_inf_A_B_join
+- test_aamped_one_subsequence_inf_self_join
+- test_aamped_one_subsequence_nan_A_B_join
+- test_aamped_one_subsequence_nan_self_join
+- test_aamped_self_join
+- test_aamped_self_join_KNN
+- test_aamped_self_join_df
+- test_aamped_self_join_larger_window
+- test_aamped_self_join_larger_window_df
+- test_aamped_two_subsequences_inf_A_B_join
+- test_aamped_two_subsequences_nan_A_B_join
+- test_aamped_two_subsequences_nan_inf_A_B_join
+- test_aamped_two_subsequences_nan_inf_A_B_join_swap
+- test_constant_subsequence_A_B_join_df_swap
+- test_two_constant_subsequences_A_B_join
+- test_two_constant_subsequences_A_B_join_df
+- test_two_constant_subsequences_A_B_join_swap

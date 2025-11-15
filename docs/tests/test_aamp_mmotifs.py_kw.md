@@ -1,0 +1,11 @@
+# Keywords: test_aamp_mmotifs.py
+
+**Total:** 7
+
+- test_aamp_mmotifs_default_parameters
+- test_aamp_mmotifs_max_distance
+- test_aamp_mmotifs_max_distance_max_matches_none
+- test_aamp_mmotifs_max_motifs_1_max_matches_2_k_1
+- test_aamp_mmotifs_more_motif_pairs_cutoffs_3
+- test_aamp_mmotifs_more_motif_pairs_cutoffs_as_list
+- test_aamp_mmotifs_two_motif_pairs_max_motifs_2

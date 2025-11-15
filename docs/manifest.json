@@ -1,0 +1,2107 @@
+{
+  "repo_name": "stumpy",
+  "repo_source": "local",
+  "repo_fingerprint": "423c679fdfcdd547744d2b9a2aed7565124fd6e1",
+  "generator_version": "1.0.0",
+  "scan_timestamp": "2025-11-15T09:42:55.280080Z",
+  "file_count": 143,
+  "docs_count": 281,
+  "bytes_written": 9520471,
+  "files": [
+    {
+      "path": "./test.sh",
+      "size": 12415,
+      "type": "unknown"
+    },
+    {
+      "path": "./pip.sh",
+      "size": 225,
+      "type": "unknown"
+    },
+    {
+      "path": "./pypi.sh",
+      "size": 3650,
+      "type": "unknown"
+    },
+    {
+      "path": "./conda.sh",
+      "size": 4746,
+      "type": "unknown"
+    },
+    {
+      "path": "./pyproject.toml",
+      "size": 1796,
+      "type": "unknown"
+    },
+    {
+      "path": "./ray_python_version.py",
+      "size": 341,
+      "type": "unknown"
+    },
+    {
+      "path": "./.gitignore",
+      "size": 250,
+      "type": "unknown"
+    },
+    {
+      "path": "./.fossa.yml",
+      "size": 292,
+      "type": "unknown"
+    },
+    {
+      "path": "./.flake8",
+      "size": 327,
+      "type": "unknown"
+    },
+    {
+      "path": "./requirements.txt",
+      "size": 38,
+      "type": "unknown"
+    },
+    {
+      "path": "./environment.yml",
+      "size": 569,
+      "type": "unknown"
+    },
+    {
+      "path": "./docstring.py",
+      "size": 3774,
+      "type": "unknown"
+    },
+    {
+      "path": "./LICENSE.txt",
+      "size": 1604,
+      "type": "unknown"
+    },
+    {
+      "path": "./.gitattributes",
+      "size": 61,
+      "type": "unknown"
+    },
+    {
+      "path": "./whitelist.txt",
+      "size": 1253,
+      "type": "unknown"
+    },
+    {
+      "path": "./MANIFEST.in",
+      "size": 47,
+      "type": "unknown"
+    },
+    {
+      "path": "./min_versions.py",
+      "size": 7821,
+      "type": "unknown"
+    },
+    {
+      "path": "./setup.sh",
+      "size": 853,
+      "type": "unknown"
+    },
+    {
+      "path": "./doctest.sh",
+      "size": 186,
+      "type": "unknown"
+    },
+    {
+      "path": "./CITATION.bib",
+      "size": 273,
+      "type": "unknown"
+    },
+    {
+      "path": "./pytest.ini",
+      "size": 29,
+      "type": "unknown"
+    },
+    {
+      "path": "./conftest.py",
+      "size": 268,
+      "type": "unknown"
+    },
+    {
+      "path": "./CODE_OF_CONDUCT.md",
+      "size": 3503,
+      "type": "unknown"
+    },
+    {
+      "path": "./CONTRIBUTING.md",
+      "size": 2061,
+      "type": "unknown"
+    },
+    {
+      "path": "./fastmath.py",
+      "size": 13939,
+      "type": "unknown"
+    },
+    {
+      "path": "./CHANGELOG.md",
+      "size": 27828,
+      "type": "unknown"
+    },
+    {
+      "path": "./.readthedocs.yml",
+      "size": 312,
+      "type": "unknown"
+    },
+    {
+      "path": "./postBuild",
+      "size": 78,
+      "type": "unknown"
+    },
+    {
+      "path": "./README.rst",
+      "size": 26951,
+      "type": "unknown"
+    },
+    {
+      "path": "./codecov.yml",
+      "size": 52,
+      "type": "unknown"
+    },
+    {
+      "path": "./numba.sh",
+      "size": 30,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Time_Series_Chains.ipynb",
+      "size": 233587,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Multidimensional_Motif_Discovery.ipynb",
+      "size": 1043159,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_AB_Joins.ipynb",
+      "size": 519993,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Pattern_Matching.ipynb",
+      "size": 1209880,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Consensus_Motif.ipynb",
+      "size": 669788,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Fast_Approximate_Matrix_Profiles.ipynb",
+      "size": 575810,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Shapelet_Discovery.ipynb",
+      "size": 616622,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Semantic_Segmentation.ipynb",
+      "size": 8658365,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_STUMPY_Basics.ipynb",
+      "size": 1452643,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/README",
+      "size": 30,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Matrix_Profiles_For_Streaming_Data.ipynb",
+      "size": 24356438,
+      "type": "unknown"
+    },
+    {
+      "path": "./notebooks/Tutorial_Annotation_Vectors.ipynb",
+      "size": 1213870,
+      "type": "unknown"
+    },
+    {
+      "path": "./paper/paper.md",
+      "size": 2934,
+      "type": "unknown"
+    },
+    {
+      "path": "./paper/paper.bib",
+      "size": 1942,
+      "type": "unknown"
+    },
+    {
+      "path": "./paper/matrix_profile.jpeg",
+      "size": 439949,
+      "type": "unknown"
+    },
+    {
+      "path": "./paper/stumpy_logo_small.png",
+      "size": 20914,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_aampdist.py",
+      "size": 1195,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_non_normalized_decorator.py",
+      "size": 13265,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_ostinato.py",
+      "size": 8804,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_stimp.py",
+      "size": 3248,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stumpi.py",
+      "size": 39386,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamp_stimp.py",
+      "size": 6067,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aampdist_snippets.py",
+      "size": 3870,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamp.py",
+      "size": 9297,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_floss.py",
+      "size": 15461,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mparray.py",
+      "size": 4816,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aampdist.py",
+      "size": 3396,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_snippets.py",
+      "size": 6740,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mmotifs.py",
+      "size": 7833,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_maamped.py",
+      "size": 7709,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_maamp.py",
+      "size": 10377,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_mpdist.py",
+      "size": 1948,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mpdist.py",
+      "size": 7030,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_ray.py",
+      "size": 6469,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_aamp_stimp.py",
+      "size": 1788,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mstump.py",
+      "size": 17174,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stamp.py",
+      "size": 8981,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_config.py",
+      "size": 861,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_motifs.py",
+      "size": 18388,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stumped.py",
+      "size": 29746,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamp_mmotifs.py",
+      "size": 8077,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_core.py",
+      "size": 59870,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_aamp_ostinato.py",
+      "size": 4050,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_fastmath.py",
+      "size": 1734,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamped.py",
+      "size": 27413,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_precision.py",
+      "size": 6631,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stomp.py",
+      "size": 3887,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stimp.py",
+      "size": 9321,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_aamp.py",
+      "size": 14974,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_stump.py",
+      "size": 16802,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_gpu_ostinato.py",
+      "size": 6025,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_scrump.py",
+      "size": 34247,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_chains.py",
+      "size": 1195,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mstumped.py",
+      "size": 8618,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamp_ostinato.py",
+      "size": 7156,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_scraamp.py",
+      "size": 29275,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aamp_motifs.py",
+      "size": 6865,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_stump.py",
+      "size": 11016,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_cache.py",
+      "size": 1012,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/naive.py",
+      "size": 76135,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_mmparray.py",
+      "size": 874,
+      "type": "unknown"
+    },
+    {
+      "path": "./tests/test_aampi.py",
+      "size": 35845,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_aamp.py",
+      "size": 24256,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/cache.py",
+      "size": 7787,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mpdist.py",
+      "size": 13945,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamp_stimp.py",
+      "size": 20498,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_stimp.py",
+      "size": 6945,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/snippets.py",
+      "size": 12635,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stumpi.py",
+      "size": 17863,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_aampdist.py",
+      "size": 2599,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamped.py",
+      "size": 14925,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stimp.py",
+      "size": 27084,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/maamped.py",
+      "size": 13532,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stumped.py",
+      "size": 24232,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mmotifs.py",
+      "size": 9864,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_aamp_stimp.py",
+      "size": 3944,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mparray.py",
+      "size": 4931,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aampdist_snippets.py",
+      "size": 9205,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aampdist.py",
+      "size": 7032,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/chains.py",
+      "size": 4355,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamp_motifs.py",
+      "size": 15554,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamp.py",
+      "size": 14486,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/maamp.py",
+      "size": 30896,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aampi.py",
+      "size": 12703,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_aamp_ostinato.py",
+      "size": 3620,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mstumped.py",
+      "size": 17355,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamp_ostinato.py",
+      "size": 14681,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/aamp_mmotifs.py",
+      "size": 6541,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_ostinato.py",
+      "size": 5214,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/__init__.py",
+      "size": 8316,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/floss.py",
+      "size": 26580,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/ostinato.py",
+      "size": 18579,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mstump.py",
+      "size": 40907,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stump.py",
+      "size": 26692,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_stump.py",
+      "size": 30135,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/motifs.py",
+      "size": 23036,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stamp.py",
+      "size": 8224,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/fastmath.py",
+      "size": 2093,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/stomp.py",
+      "size": 5901,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/mmparray.py",
+      "size": 77,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/gpu_mpdist.py",
+      "size": 5225,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/core.py",
+      "size": 136987,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/config.py",
+      "size": 2766,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/scraamp.py",
+      "size": 28544,
+      "type": "unknown"
+    },
+    {
+      "path": "./stumpy/scrump.py",
+      "size": 39211,
+      "type": "unknown"
+    }
+  ],
+  "status": "complete",
+  "generation_complete_timestamp": "2025-11-15T09:58:46.467777Z",
+  "docs_types": {
+    "file_docs": 132,
+    "keyword_indices": 129,
+    "folder_indices": 6
+  },
+  "words_estimated": 249627,
+  "file_checksums": {
+    "keywords.md": {
+      "sha256": "a22cd377d9feebda927d189371a4c56d6a5e94fb6a6d0c42ce74ca7225110f95",
+      "size": 44006,
+      "words": 4635
+    },
+    "verification_report.md": {
+      "sha256": "e58df249d6a7dbff19117ceaf3432a61ea2a11ca161b12cfb7cfeef0c894cee7",
+      "size": 7210,
+      "words": 662
+    },
+    "comprehensive_book.md": {
+      "sha256": "34067d68ccfc23940beeb425267a2d697febb5a1c2de6f3352251f7724906930",
+      "size": 13533,
+      "words": 1064
+    },
+    "pull_request_template.md": {
+      "sha256": "429ac35aa580afb5ad22b91e067a1d7fe50036414b210234e6cf7a0fb5a751bb",
+      "size": 870,
+      "words": 150
+    },
+    "index.md": {
+      "sha256": "86d3e4c93ad2dcf99dd4a2aabad5dcb97473994d1ba02d263c9be4a5f85905fa",
+      "size": 656,
+      "words": 60
+    },
+    "root/codecov.yml_docs.md": {
+      "sha256": "62708844f677df0445f81ba3bdc3221876ca4638396f7513b6a1d3b441fb079d",
+      "size": 176,
+      "words": 22
+    },
+    "root/whitelist.txt_kw.md": {
+      "sha256": "b72bcd4b7965f957a9864440aff7f7db91af61221402240c180acb26958f7226",
+      "size": 41,
+      "words": 5
+    },
+    "root/CHANGELOG.md_docs.md": {
+      "sha256": "1d6f59a55b105ee5f849f5fc5028698c372df72af37b6e5e907603d69943bba9",
+      "size": 27959,
+      "words": 3999
+    },
+    "root/LICENSE.txt_docs.md": {
+      "sha256": "fc3c5add0d4fc98c4c8e0a634d3a5ebbacd8d8b80c5e9444447e2f72f82b598e",
+      "size": 1732,
+      "words": 259
+    },
+    "root/doc.md": {
+      "sha256": "cfe6facfef155c023b45d038a8fe9cb7fe45011e901c6aa62ca2538236c1a113",
+      "size": 1208,
+      "words": 167
+    },
+    "root/pypi.sh_kw.md": {
+      "sha256": "c7ce653e1be0ea046b344c10c2a9f4353b92d9b8a8fbf68c1b27f2ebdc93f378",
+      "size": 35,
+      "words": 5
+    },
+    "root/fastmath.py_kw.md": {
+      "sha256": "409601b055d0b2bd788f69a12ec73ae9d4a13c8ff422dc4d97bc53a0ff3c7190",
+      "size": 285,
+      "words": 35
+    },
+    "root/whitelist.txt_docs.md": {
+      "sha256": "1606ffcb49cf580f5bcb1b5f174019f0b1285f39553cda6d59a8fadf1f697517",
+      "size": 1386,
+      "words": 199
+    },
+    "root/numba.sh_kw.md": {
+      "sha256": "aa80447d75989d491f96736b1cc4afe06f966f16b19115658792fcd745c8421b",
+      "size": 36,
+      "words": 5
+    },
+    "root/README.rst_docs.md": {
+      "sha256": "35fd03d02a27e38a8a1a4c24963f5554fa55e0f491774538be00836e3b8e65af",
+      "size": 27079,
+      "words": 2530
+    },
+    "root/setup.sh_kw.md": {
+      "sha256": "ceecc953a783b0dd8e07e55c9686c3c614bc734405ee5756b1cfdb9de95635b8",
+      "size": 36,
+      "words": 5
+    },
+    "root/requirements.txt_kw.md": {
+      "sha256": "24658ce32cd3ec328b4ff1ed50dba3137bae31b439320b7bf77eed8c489f011d",
+      "size": 44,
+      "words": 5
+    },
+    "root/fastmath.py_docs.md": {
+      "sha256": "69bf14ef0c3da1822f04c92513f4e6e60c21ab44b313538cd8dab32150ac0fd6",
+      "size": 14068,
+      "words": 1392
+    },
+    "root/LICENSE.txt_kw.md": {
+      "sha256": "46335a5492a6fecccfdbdd0376bef49cac6a732c262fc9611cd8c4dd95d0b81f",
+      "size": 39,
+      "words": 5
+    },
+    "root/doctest.sh_kw.md": {
+      "sha256": "9e0052e51fd9d265afa02e953e252cdd047b4102a752537acce526a4ac8a3bb6",
+      "size": 38,
+      "words": 5
+    },
+    "root/test.sh_kw.md": {
+      "sha256": "525812e9e10f2ac630649532c926f0240e1e19ba20271ade06458feee51dd953",
+      "size": 35,
+      "words": 5
+    },
+    "root/requirements.txt_docs.md": {
+      "sha256": "ced6176de5da7a79de57a4ea302bf49afc4f3208e234a6bc1937d8db72109afc",
+      "size": 172,
+      "words": 19
+    },
+    "root/docstring.py_docs.md": {
+      "sha256": "002e6b8799e61b7dde031baab399e7adc61644a88b5c9e20400fd3195c1505c2",
+      "size": 3904,
+      "words": 386
+    },
+    "root/min_versions.py_docs.md": {
+      "sha256": "f66177019a5f62ad9978ef3497c5129d8c62a0f08a29d626c5de41360af59956",
+      "size": 7957,
+      "words": 591
+    },
+    "root/environment.yml_docs.md": {
+      "sha256": "e6c3669313594d70aad0711f6e56611b5e7ff4b3a293c4f149330ba1138b08e2",
+      "size": 703,
+      "words": 72
+    },
+    "root/.gitattributes_kw.md": {
+      "sha256": "d92dbc70577f8d737e77d436c0768905e4aefe6c51412335ce38ebc5863f312a",
+      "size": 42,
+      "words": 5
+    },
+    "root/process_remaining_files.py_kw.md": {
+      "sha256": "58c98f50b1658c44a9bac1a5bd420aa396471c9433afaff97b42af9388207bf5",
+      "size": 212,
+      "words": 21
+    },
+    "root/pyproject.toml_kw.md": {
+      "sha256": "3bbb030cb401f9261ab05c358d4e22d18ec6f2fb08f6b8329052bedaf60f0473",
+      "size": 42,
+      "words": 5
+    },
+    "root/conda.sh_kw.md": {
+      "sha256": "fef5fcea321cf2a24870a1b0b7912d43d2bd184c9c51db6e390ca3a888430496",
+      "size": 36,
+      "words": 5
+    },
+    "root/CITATION.bib_docs.md": {
+      "sha256": "3e111ed24a101b84d47e3ffea5d28bde0b7db759f02190cacafcd92ebb684810",
+      "size": 401,
+      "words": 57
+    },
+    "root/ray_python_version.py_docs.md": {
+      "sha256": "92a78bdf6914129622b5edfbfc0d1f181307516d52133469db8cff1e57e411e9",
+      "size": 486,
+      "words": 46
+    },
+    "root/pyproject.toml_docs.md": {
+      "sha256": "cce551e2a2c20859e60902f6f4bc236b131146c2def56d05069cfc174a11244b",
+      "size": 1931,
+      "words": 235
+    },
+    "root/CODE_OF_CONDUCT.md_kw.md": {
+      "sha256": "524fb472af6abe295362f5e76b93a88d4f8411382dcb697c661b2659d2d65524",
+      "size": 46,
+      "words": 5
+    },
+    "root/.fossa.yml_docs.md": {
+      "sha256": "c56f4c88641ccc69767eb3f83168a4ff59a7c0ecc7d7b21bcd9a0f98520c8864",
+      "size": 416,
+      "words": 48
+    },
+    "root/process_remaining_files.py_docs.md": {
+      "sha256": "b9aea7ec7a5722d6cb159697c6c0b481c945acd813e68c84f061cf23ae4e9e5f",
+      "size": 6965,
+      "words": 601
+    },
+    "root/CITATION.bib_kw.md": {
+      "sha256": "157d66436bf67d3a463cf526e5e1f36dc27006a1c44310be9ea73c24439a43f8",
+      "size": 40,
+      "words": 5
+    },
+    "root/CONTRIBUTING.md_docs.md": {
+      "sha256": "beb7012c2ed65260d7bfb94a268fcbaa2ed7743f739820f4d97978afd5d5442a",
+      "size": 2196,
+      "words": 305
+    },
+    "root/generate_docs.py_kw.md": {
+      "sha256": "18d5084f11a9e56cb2fcf9fb5aec75041f0d3c14b40ba4bd7b15f6894d3f4c28",
+      "size": 339,
+      "words": 41
+    },
+    "root/conftest.py_kw.md": {
+      "sha256": "367870248c1284b4626ef52c6947d3389d32fa9a32181a41934e1698b67654c3",
+      "size": 39,
+      "words": 5
+    },
+    "root/sub.md": {
+      "sha256": "39964537379dcb2cde76fa26339fdc4d700ac0fa53a235f7ffc71be52f3ad1d2",
+      "size": 2183,
+      "words": 335
+    },
+    "root/setup.sh_docs.md": {
+      "sha256": "3dd92d3cedac9796fa5f0e9d4b1bec46015d5e1ff730ae70d8843e3f30b45f31",
+      "size": 972,
+      "words": 125
+    },
+    "root/docstring.py_kw.md": {
+      "sha256": "0947d74f2c343123badb5e7e749702b1610b3786c2da7854704bec31e753c996",
+      "size": 95,
+      "words": 11
+    },
+    "root/MANIFEST.in_kw.md": {
+      "sha256": "4baa18d38bd42513b0e5d2f04ad8c32d3123fb655ff8481bf0f93ac7ba7739ea",
+      "size": 39,
+      "words": 5
+    },
+    "root/generate_docs.py_docs.md": {
+      "sha256": "efb4bf915c381052a4c491e95e07b30f000c892e7c07be4e656c09808bd260cc",
+      "size": 18981,
+      "words": 1542
+    },
+    "root/index.md": {
+      "sha256": "5af69b7694f3523454b8b27049c7e3b23c36bffc8d9de42c33c2afde5d1c7489",
+      "size": 1582,
+      "words": 88
+    },
+    "root/.gitignore_kw.md": {
+      "sha256": "9c350f04361b04b944415a25da58567f871d4726e8940ac4a53cc4a80d1ee598",
+      "size": 38,
+      "words": 5
+    },
+    "root/environment.yml_kw.md": {
+      "sha256": "173cd1a33e13e1fecc6c17846dddde422ede9530eee8c99fd6da012aa08e80c5",
+      "size": 43,
+      "words": 5
+    },
+    "root/pip.sh_docs.md": {
+      "sha256": "223899b7b453f5c709312d852d75413f6c6188c19d943c73df038deaca0bd4b4",
+      "size": 339,
+      "words": 44
+    },
+    "root/.gitattributes_docs.md": {
+      "sha256": "c00f1c07681b45a54b3ca44b5f3a0866b0fc17fa250d0d89d2fa3c4aa329a995",
+      "size": 188,
+      "words": 20
+    },
+    "root/CHANGELOG.md_kw.md": {
+      "sha256": "1cc5b453f23f40a6b64eccc821e2286e104cafd2dcda9531e42003b97bf0d376",
+      "size": 40,
+      "words": 5
+    },
+    "root/.flake8_kw.md": {
+      "sha256": "53d908eb8227cdc3a1deed2faf10329d2467a3c6a6f714858bc70fbfa3716a04",
+      "size": 35,
+      "words": 5
+    },
+    "root/CODE_OF_CONDUCT.md_docs.md": {
+      "sha256": "fd9be6a7349ff90c6f081be9902fa0b31f2a92c30543744dbe80c0f4c86da22b",
+      "size": 3644,
+      "words": 500
+    },
+    "root/test.sh_docs.md": {
+      "sha256": "9b72b975efcf8e3e1486f2c5e2e1d783ab6f740b53d3d56e6d0f565413c54e48",
+      "size": 12536,
+      "words": 1424
+    },
+    "root/doctest.sh_docs.md": {
+      "sha256": "f1a36936402d3ea6c79750a26516a9b954137979e63d87233c21f8fdccbe5dac",
+      "size": 308,
+      "words": 29
+    },
+    "root/ray_python_version.py_kw.md": {
+      "sha256": "d4becf04625ca856c2a47ab88378519e8d97961e43d68574bc09700ec45679f9",
+      "size": 49,
+      "words": 5
+    },
+    "root/pytest.ini_docs.md": {
+      "sha256": "07c500daaec068b5e79b8369a4ac02af98cb35f256044152395c66b191bb7416",
+      "size": 151,
+      "words": 18
+    },
+    "root/CONTRIBUTING.md_kw.md": {
+      "sha256": "75aca21907b24011a983153bd539713cd4307959eb98e824b613220c6e586009",
+      "size": 43,
+      "words": 5
+    },
+    "root/.readthedocs.yml_docs.md": {
+      "sha256": "915a3766c94d9a8cc2d601ac3b5d1767a33a43a6fd2b9a26ca5537feb2d6e8a4",
+      "size": 448,
+      "words": 47
+    },
+    "root/numba.sh_docs.md": {
+      "sha256": "101ffc5fa3b9f4abf1c2985777787f80954d87e1a8cc52eb566848472ddc6051",
+      "size": 147,
+      "words": 19
+    },
+    "root/pip.sh_kw.md": {
+      "sha256": "e0cbdcf0ca754abc3dc1e5f7e58418de4acddd5cf1621882233d36c8354186a1",
+      "size": 34,
+      "words": 5
+    },
+    "root/.fossa.yml_kw.md": {
+      "sha256": "b45a503eea20c717ef2886855f82c4f23fe779eb4390e9ebdc2cc0cba2ac4c6a",
+      "size": 38,
+      "words": 5
+    },
+    "root/conftest.py_docs.md": {
+      "sha256": "767ece974b84aa93379835289a36e3042179fcd785d083dfc6a373d85c0b4f33",
+      "size": 392,
+      "words": 61
+    },
+    "root/postBuild_docs.md": {
+      "sha256": "cb9fb0bfd9ae9a240d1202a451886dab1fc25c5160548480617e43408f0884ad",
+      "size": 195,
+      "words": 25
+    },
+    "root/codecov.yml_kw.md": {
+      "sha256": "4a5002e02ac477c10ca33975330efe62b955d9c5868df29de1d857aa4e2684f8",
+      "size": 39,
+      "words": 5
+    },
+    "root/pypi.sh_docs.md": {
+      "sha256": "e89b8fba08e471fcc5eb6db92c72a5fddaaa30f805bc28d0ae0d8f12804f81f5",
+      "size": 3770,
+      "words": 562
+    },
+    "root/postBuild_kw.md": {
+      "sha256": "2db8e58cadd19002db6bec4f4bd2ff4fd1448c6e4214c1eea8f8cb29149b1bab",
+      "size": 37,
+      "words": 5
+    },
+    "root/.gitignore_docs.md": {
+      "sha256": "21956259c82ad2df64ce9d85cf013483392f27e0f504ada23554d600787fe904",
+      "size": 371,
+      "words": 40
+    },
+    "root/.readthedocs.yml_kw.md": {
+      "sha256": "2d82a30c1fa26fb4ec502313cc6f4d17a4528635fb0f023a9cad782556da07d5",
+      "size": 44,
+      "words": 5
+    },
+    "root/min_versions.py_kw.md": {
+      "sha256": "a04aa396a8803a2036951c03239c72b496c41bc576e92cad11c4653ad84ab706",
+      "size": 247,
+      "words": 21
+    },
+    "root/.flake8_docs.md": {
+      "sha256": "dbae93bae4144063a72201824f23e820b0e04eff3ecb814aa630964c23ef989a",
+      "size": 442,
+      "words": 42
+    },
+    "root/conda.sh_docs.md": {
+      "sha256": "ab796d45fc0ec62e0236c4a87f523b7c60f4cdca1a7412076c39abdcc77c0914",
+      "size": 4868,
+      "words": 558
+    },
+    "root/MANIFEST.in_docs.md": {
+      "sha256": "6ad3614a563980180d5c897146d9f6908884e1b242f56d4036cc8a898153f1bd",
+      "size": 170,
+      "words": 22
+    },
+    "root/README.rst_kw.md": {
+      "sha256": "a18ea1c08dfbf902dfe2df42dec153d1908451c392a6eae281f45e5231b9b6e2",
+      "size": 38,
+      "words": 5
+    },
+    "root/pytest.ini_kw.md": {
+      "sha256": "68f18013a266255d36a67f403af52c3369cb824ad8eea52ab73cf340dae145ff",
+      "size": 38,
+      "words": 5
+    },
+    "notebooks/Tutorial_Annotation_Vectors.ipynb_docs.md": {
+      "sha256": "c631917d07d19b499fe6563b9f450acfebf043b1b470ec440d067fa0471a81f2",
+      "size": 1214755,
+      "words": 3282
+    },
+    "notebooks/README_kw.md": {
+      "sha256": "ea70e4dca48c69fe5cf295d67e0c1ded2bc16112983bde9d4f7af68d9abd7266",
+      "size": 34,
+      "words": 5
+    },
+    "notebooks/doc.md": {
+      "sha256": "79d74164dd7cca997d3097c451a7926c9c9989675e2de261401bd8ffa935a447",
+      "size": 617,
+      "words": 47
+    },
+    "notebooks/Tutorial_Consensus_Motif.ipynb_kw.md": {
+      "sha256": "a8f2aba3f5e1c4801712c8551b68d90d2977a0aa9c0dd8fe036e6fe337fbc74e",
+      "size": 52227,
+      "words": 4458
+    },
+    "notebooks/Tutorial_Fast_Approximate_Matrix_Profiles.ipynb_docs.md": {
+      "sha256": "8dcaae647f5083d0895c0ff9fd427532eae180942e1e89aaa32fa327c6edc39f",
+      "size": 576732,
+      "words": 2210
+    },
+    "notebooks/Tutorial_AB_Joins.ipynb_docs.md": {
+      "sha256": "10352591014550bfe0c59e65dfaf1101efae543a82bfa4c1be7c7f42337c0157",
+      "size": 520843,
+      "words": 1907
+    },
+    "notebooks/Tutorial_Fast_Approximate_Matrix_Profiles.ipynb_kw.md": {
+      "sha256": "57dfd65c7b2a8c57a3064812fdb80fe0b7ba8d5add5fddcbec6f9a0e006cdab4",
+      "size": 55980,
+      "words": 3968
+    },
+    "notebooks/Tutorial_Matrix_Profiles_For_Streaming_Data.ipynb_docs.md": {
+      "sha256": "99a1dce3807e2e1849f10771bcc88d75ee2a8e595ea37c57ee5db96226d506f0",
+      "size": 4681242,
+      "words": 53581
+    },
+    "notebooks/sub.md": {
+      "sha256": "0b8f889d9e258b220c68e99b525d07c7d4ce0c3637e925d7b7ee39c64cffaba9",
+      "size": 79,
+      "words": 10
+    },
+    "notebooks/Tutorial_AB_Joins.ipynb_kw.md": {
+      "sha256": "5e942a897655e8767d0fc70331558df91522fe688ef8290ce5fb4312f1b14137",
+      "size": 36229,
+      "words": 3380
+    },
+    "notebooks/index.md": {
+      "sha256": "f17fcc81580c012f4bbc0c613daa8120203bd684f46ddcfeb3f10d3087cdbb85",
+      "size": 1096,
+      "words": 37
+    },
+    "notebooks/Tutorial_Annotation_Vectors.ipynb_kw.md": {
+      "sha256": "c676edd840ed3b0362621993df1792be7105768f820856d7b93c439d78486fc0",
+      "size": 66122,
+      "words": 5438
+    },
+    "notebooks/Tutorial_Consensus_Motif.ipynb_docs.md": {
+      "sha256": "f93dc8cccdb900e7c8b0b573593f6c37bd3ffcc8aa3c6e94b320dff6969c8aa4",
+      "size": 670659,
+      "words": 1883
+    },
+    "notebooks/README_docs.md": {
+      "sha256": "339e1bee26ec8e7a34314a68b98d08a65d0ea546905b300189ac2a3b5d624601",
+      "size": 151,
+      "words": 21
+    },
+    "paper/doc.md": {
+      "sha256": "4b9e0379f91365e4ab357a420f4e9fbc079d421e0ec9144b1fdb50ba835090f9",
+      "size": 254,
+      "words": 38
+    },
+    "paper/paper.md_kw.md": {
+      "sha256": "4b5daff001db8ea8b01c34fe5a98952af0e226579d9c019c2524c25d0c91a731",
+      "size": 36,
+      "words": 5
+    },
+    "paper/paper.md_docs.md": {
+      "sha256": "3746e45bbaa7e1784c1a31b3bbf8cdb9bad8bbd519f1fa4c83e93a3415f86367",
+      "size": 3061,
+      "words": 436
+    },
+    "paper/paper.bib_docs.md": {
+      "sha256": "1646a4af64aa7c7363acaf17af78741d355d7994b373bfaf28741af5d454d830",
+      "size": 2072,
+      "words": 204
+    },
+    "paper/matrix_profile.jpeg_docs.md": {
+      "sha256": "4f5867e42b1690b4e4e3092a30fbea2e37ba642ed373aed54a9955d4014c730e",
+      "size": 74,
+      "words": 6
+    },
+    "paper/sub.md": {
+      "sha256": "549c4207d50081dfb5d4edcd5679207e05c269e1c6a951b81aa26c7e5e0de987",
+      "size": 71,
+      "words": 10
+    },
+    "paper/index.md": {
+      "sha256": "1ab3228b0012aa90c6af0866d1ed42d4cde9a1768928e0144dd659b29894760c",
+      "size": 273,
+      "words": 21
+    },
+    "paper/paper.bib_kw.md": {
+      "sha256": "1d4cf1be77f29c2ff5b96c6ab73473da37b679354e0bd08b3f9bee9eb57182c3",
+      "size": 37,
+      "words": 5
+    },
+    "paper/stumpy_logo_small.png_docs.md": {
+      "sha256": "4966f0ddfd78319030a9fb31598c583332a5eb9381dcb0611d30a02afa39d81c",
+      "size": 78,
+      "words": 6
+    },
+    "tests/test_mstumped.py_kw.md": {
+      "sha256": "0ef67509fe43e7b2e58de26cd14e4e3c0bf2a5416335809bfb76471e91f6ee0f",
+      "size": 576,
+      "words": 33
+    },
+    "tests/test_config.py_kw.md": {
+      "sha256": "b75d73f012f520cf45a5cff88416aa05f40b6908f0bf29be8659888d353cafc8",
+      "size": 115,
+      "words": 11
+    },
+    "tests/test_core.py_kw.md": {
+      "sha256": "9db47318b54d877071129f2d3d5e54a1603aeee14cc4cd5f43886ceaf28dd96d",
+      "size": 3019,
+      "words": 207
+    },
+    "tests/test_gpu_stimp.py_docs.md": {
+      "sha256": "740d3e460d90ae62dbc516371fc1adfd7c1e842ea8f6873d10212a65e1195d8e",
+      "size": 3394,
+      "words": 286
+    },
+    "tests/test_ray.py_docs.md": {
+      "sha256": "15590aca977b33ae9695dabb91b659a63af8febae977edf701e824a323e10cff",
+      "size": 6603,
+      "words": 586
+    },
+    "tests/test_stimp.py_kw.md": {
+      "sha256": "b04eee46c1f3067506cc1211fde2c110de685159b3bfb6c66a990072bfb965d1",
+      "size": 208,
+      "words": 19
+    },
+    "tests/test_aamped.py_kw.md": {
+      "sha256": "9848a49e66ac23c85b50980ba3298e8713138d0dcbeaa7cefc69d247fd743be3",
+      "size": 1294,
+      "words": 67
+    },
+    "tests/test_floss.py_docs.md": {
+      "sha256": "33dcc76bd4897b41e9cdf39b4fb1f8c584263c168dd6981e69963f9c951484ac",
+      "size": 15600,
+      "words": 1496
+    },
+    "tests/test_non_normalized_decorator.py_docs.md": {
+      "sha256": "3cec2121eca4bd014d53dac8d4ae864dec75535f3dab889b37db2de84f7bd116",
+      "size": 13442,
+      "words": 1190
+    },
+    "tests/test_gpu_aampdist.py_docs.md": {
+      "sha256": "59e3da18a5a1496c2d888f58f8531d3f6aaaf5e362be87c393c754dbadbfc03d",
+      "size": 1346,
+      "words": 127
+    },
+    "tests/test_mstump.py_docs.md": {
+      "sha256": "5c1179cc00d98dd7cc0e7f04f2dbaa3d6aa7ade7381ce55d5c9d7f876a0c00f9",
+      "size": 17315,
+      "words": 1566
+    },
+    "tests/doc.md": {
+      "sha256": "edee66623b51ffdd64f8f7a9c572814a37e991727fcc44540db1070a3fbca313",
+      "size": 572,
+      "words": 64
+    },
+    "tests/test_snippets.py_kw.md": {
+      "sha256": "98c9e27fa15d0c956440b668f3c9c7ae9d5b1998c7bc3e297317ccc40539bdfa",
+      "size": 320,
+      "words": 21
+    },
+    "tests/test_fastmath.py_kw.md": {
+      "sha256": "2c570ac716d85a71958a19fc00dcdebeed428a631f40abb05ffd51d4c3c97d69",
+      "size": 68,
+      "words": 9
+    },
+    "tests/test_gpu_mpdist.py_docs.md": {
+      "sha256": "7cb36c4887ae03e0aec1f904d989873d1752cf6a119cb36a1e14fd76d49b0a62",
+      "size": 2095,
+      "words": 160
+    },
+    "tests/test_aamp_motifs.py_kw.md": {
+      "sha256": "543203a1b79e272039bab0a2e4ee17c8bdb64776d6aaebff7037f2d82b53979c",
+      "size": 248,
+      "words": 19
+    },
+    "tests/test_aampdist.py_kw.md": {
+      "sha256": "4b2f1cd5000e0f34b3fe1415065dda49aa242a0f042f3fbf50852fe5304cebb7",
+      "size": 214,
+      "words": 21
+    },
+    "tests/test_gpu_aamp.py_docs.md": {
+      "sha256": "c94732584d1b9be06737943698e46d678c7736a3c088c4ff63840b4fd4eecc46",
+      "size": 15119,
+      "words": 1147
+    },
+    "tests/test_stomp.py_docs.md": {
+      "sha256": "e89d9d58252a2ba353d9bb99ada08a3f8baa5984e6c9e83dfa84b26dbb4d583e",
+      "size": 4025,
+      "words": 316
+    },
+    "tests/test_gpu_aamp_stimp.py_docs.md": {
+      "sha256": "f867517efaa0bc716c5ddd1b011e4e3abc38beb6248dc5cc44dedb6164347eec",
+      "size": 1943,
+      "words": 175
+    },
+    "tests/test_chains.py_docs.md": {
+      "sha256": "90f4c116cd7390c8a84dd022d0ef6b14800bf7643e95271be2bf1bb3116674f2",
+      "size": 1334,
+      "words": 163
+    },
+    "tests/test_maamped.py_kw.md": {
+      "sha256": "f22c7feef516a39ee4c040c23ce89b8f4e839aff302406fd90b6031d9bc6d53b",
+      "size": 531,
+      "words": 31
+    },
+    "tests/test_stumped.py_docs.md": {
+      "sha256": "106fdf2e9f05bb2da65d14089af713e16cc3ce3ddff43e524ae5962cdcb74bda",
+      "size": 29889,
+      "words": 2044
+    },
+    "tests/test_aamp_stimp.py_kw.md": {
+      "sha256": "9a547c4db664a979b766e8b53d6c3701bf3d8b63f9cd48333ab4f94638d94acb",
+      "size": 163,
+      "words": 15
+    },
+    "tests/test_gpu_ostinato.py_kw.md": {
+      "sha256": "e4b535f0b33ac81da3cd07742d766095f0f8b164521cb70aef09d5b2e5a7ea26",
+      "size": 264,
+      "words": 17
+    },
+    "tests/test_aampdist_snippets.py_docs.md": {
+      "sha256": "49525ad6de7785f5670743c1767ce9ea7af171afa835603a20b55cd7fa3f9d7d",
+      "size": 4032,
+      "words": 277
+    },
+    "tests/test_aamped.py_docs.md": {
+      "sha256": "3ea35227fba513cb64502b3367ba7075914daa6559802ca00331da519e31ecbf",
+      "size": 27554,
+      "words": 1895
+    },
+    "tests/test_mmotifs.py_docs.md": {
+      "sha256": "9eaa1c8800ccc04cd140ffae192bda5f6f39bc5e96b1912719b6180a44f32fdd",
+      "size": 7975,
+      "words": 540
+    },
+    "tests/test_non_normalized_decorator.py_kw.md": {
+      "sha256": "b34d4c9bfff1895cfb6009a800871044f88e4aedffd26a2a1bab1aaa57bb45e5",
+      "size": 523,
+      "words": 61
+    },
+    "tests/test_aamp_stimp.py_docs.md": {
+      "sha256": "11d698f1c569ad9a1a6d9b935b51c7e46f1b000fe82deb660a161ab2b6e623ca",
+      "size": 6215,
+      "words": 521
+    },
+    "tests/test_mstump.py_kw.md": {
+      "sha256": "bb325cbd0ec65df0690cbefb8e7de9fcede96f836344509c04ee6fe628d94d25",
+      "size": 928,
+      "words": 63
+    },
+    "tests/test_aamp.py_kw.md": {
+      "sha256": "03d4caec4a6ab58a89bf38fe16106b2d074052243bc7cf6cc2c60a089073e93a",
+      "size": 475,
+      "words": 31
+    },
+    "tests/test_cache.py_docs.md": {
+      "sha256": "29d1d00fb03f914e87a3caccfc302b479e815599cfeb462859eda16796bdf4e6",
+      "size": 1149,
+      "words": 128
+    },
+    "tests/test_config.py_docs.md": {
+      "sha256": "f11e87c98a7ef39ee1a67ec66b49c240b88f6280c8d0d5f88308ce3ad3cebf03",
+      "size": 998,
+      "words": 78
+    },
+    "tests/test_snippets.py_docs.md": {
+      "sha256": "9317f45e6569256a0ffea01c07278f87e126b6a93e89f5a0718737ae3e541054",
+      "size": 6884,
+      "words": 429
+    },
+    "tests/test_aamp_motifs.py_docs.md": {
+      "sha256": "7608a88b9bad80735ea1294637d08d4c9cc6701d7f1d5577603a526feab5ad91",
+      "size": 7015,
+      "words": 824
+    },
+    "tests/naive.py_kw.md": {
+      "sha256": "9b5f9ea533146211aa01d56bd4de6ef8f3a3f59598a8a9c5a9737b1d140b421b",
+      "size": 1191,
+      "words": 145
+    },
+    "tests/test_precision.py_docs.md": {
+      "sha256": "816b8000f28d430d2e3f03e3dd14a63dcfa6cff4e6219d848e6b8fce8659edfb",
+      "size": 6777,
+      "words": 665
+    },
+    "tests/test_mmparray.py_docs.md": {
+      "sha256": "dba97d61ee3968237cb64efd404c9d2e8ba58bbb28d3da4af71919144f90fc52",
+      "size": 1015,
+      "words": 109
+    },
+    "tests/test_motifs.py_docs.md": {
+      "sha256": "982e478d465522b5adc6651f5cb0cc92531a8fa9f1d8879a1ead25b439212f71",
+      "size": 18529,
+      "words": 1824
+    },
+    "tests/test_fastmath.py_docs.md": {
+      "sha256": "455bf6eb1f02ae4a45b0b031d6ff989c6c2f61b5bcb37a71f1d8056b6ba55228",
+      "size": 1877,
+      "words": 177
+    },
+    "tests/test_aampi.py_docs.md": {
+      "sha256": "727cf5dfa16ebbda696cd014b54ad06202389e52e5f8b2d73528a4cd685c127d",
+      "size": 35986,
+      "words": 2597
+    },
+    "tests/test_gpu_stump.py_kw.md": {
+      "sha256": "36d3fade82516794073ce8ac363578da84e5fe0ff244970be087e462e01c7946",
+      "size": 702,
+      "words": 39
+    },
+    "tests/test_chains.py_kw.md": {
+      "sha256": "70b5cbb113fd27a8e26b93a4389a32e096c8b1156922be13832ebe000e166205",
+      "size": 66,
+      "words": 9
+    },
+    "tests/test_stimp.py_docs.md": {
+      "sha256": "dc88b5c15979e65916bf1b5bdf0c9541ab64c43ebc798ba32368643f11b832be",
+      "size": 9459,
+      "words": 770
+    },
+    "tests/test_aamp_mmotifs.py_docs.md": {
+      "sha256": "e2d219ba8b9e08e3c37b278cb2375ff83352bc60d0f878427588b485e70f3f78",
+      "size": 8229,
+      "words": 563
+    },
+    "tests/test_cache.py_kw.md": {
+      "sha256": "7cc6f6f014e267b7dd989fa104fd5e5f9bcbc629324a8a2d3263db7359c5eeb1",
+      "size": 99,
+      "words": 9
+    },
+    "tests/test_floss.py_kw.md": {
+      "sha256": "8dcc3a1ffa2f63a50219e17428407e8d924d87c509a3c1a361bea26336b17df7",
+      "size": 288,
+      "words": 35
+    },
+    "tests/test_gpu_aamp.py_kw.md": {
+      "sha256": "4544e73229d66da943665c25f1f3f101b38950222d5e1bf5ab6dc0468465df1e",
+      "size": 640,
+      "words": 37
+    },
+    "tests/test_mpdist.py_docs.md": {
+      "sha256": "40d8721742e7bda12df7d3da8f2192860ae85d1ac1c3085ea00f109020b94c1b",
+      "size": 7170,
+      "words": 555
+    },
+    "tests/test_maamp.py_docs.md": {
+      "sha256": "640a378aec5bdc0402d64f2f60e3a9fc151a7f2e962faff8b84229f84532e0fa",
+      "size": 10516,
+      "words": 985
+    },
+    "tests/test_mmotifs.py_kw.md": {
+      "sha256": "c3d94565106b77489b0d6521c029b64d535615086e4c5aba77e5f053ee5437b6",
+      "size": 331,
+      "words": 19
+    },
+    "tests/test_gpu_mpdist.py_kw.md": {
+      "sha256": "f130d828eb310a19235edeea0ee9f88d5fda46a5643417d39cb82b8fcbf83316",
+      "size": 98,
+      "words": 9
+    },
+    "tests/sub.md": {
+      "sha256": "c6d6aee0fc97f9ab3cf3aaa33117196b14ccf4bb863ffd7608e011b4fe9132f9",
+      "size": 9162,
+      "words": 1162
+    },
+    "tests/test_mparray.py_docs.md": {
+      "sha256": "b8cf316a7a2e977fea4701ee8680ecff9277e8ae452126770ca49093b074a6fc",
+      "size": 4958,
+      "words": 429
+    },
+    "tests/test_ostinato.py_kw.md": {
+      "sha256": "d23605b9eb74ddbf95a87f4f94640203f6b15b585405c4bef03463c3e08cc369",
+      "size": 421,
+      "words": 27
+    },
+    "tests/test_stamp.py_kw.md": {
+      "sha256": "8515f88039d303fb301026109f3f014f39d1e295b641e28415d1aaf913023c71",
+      "size": 354,
+      "words": 25
+    },
+    "tests/test_gpu_aamp_stimp.py_kw.md": {
+      "sha256": "4fbc8773c5270112b4716847f96b9d5844f68f1e144ecb9cd319ef193d18913e",
+      "size": 72,
+      "words": 7
+    },
+    "tests/test_gpu_aamp_ostinato.py_docs.md": {
+      "sha256": "cb1ceb3de27eaa4a023de8142878162afea4fc2788c0864e540ef2d74370dfbe",
+      "size": 4212,
+      "words": 398
+    },
+    "tests/index.md": {
+      "sha256": "4cf8ccbebb6261d89d8d7ed27ddf516c55571934db6b461c8fdc6c477fbd43f6",
+      "size": 2348,
+      "words": 105
+    },
+    "tests/test_maamped.py_docs.md": {
+      "sha256": "f8f9e29af25c9a686b37c6a4ac4e2584c82736a991b2287369f2e04658c9a24a",
+      "size": 7851,
+      "words": 648
+    },
+    "tests/test_stumpi.py_docs.md": {
+      "sha256": "d1b51c192570587e19d84c9d68736e0921dbe7a7f92b7f9b6e3f328fd5cc855f",
+      "size": 39529,
+      "words": 2890
+    },
+    "tests/test_mparray.py_kw.md": {
+      "sha256": "a29675674b4ba21940dacbba3687a63e1328ed8511e17c670d0d2dc2ef56e200",
+      "size": 112,
+      "words": 11
+    },
+    "tests/test_motifs.py_kw.md": {
+      "sha256": "a875992a6018e4b90018039cd2e658f73bb7747dc288cb4ebe97d8c8b00497e6",
+      "size": 472,
+      "words": 39
+    },
+    "tests/test_stumped.py_kw.md": {
+      "sha256": "32465b3695c5c3dae83f6db07a24052a4c33e188fe7a219cdcb01e88a9c74097",
+      "size": 1362,
+      "words": 69
+    },
+    "tests/test_stump.py_kw.md": {
+      "sha256": "011948b783d0fa9f748fe997dc14104a3dd33b96490a1cad8bc5c27be2792ed6",
+      "size": 530,
+      "words": 33
+    },
+    "tests/test_aamp_mmotifs.py_kw.md": {
+      "sha256": "5e4f9c254ff3d0297865ce1429c07ec8df36622f412eaa90243dc44e61370682",
+      "size": 370,
+      "words": 19
+    },
+    "tests/test_gpu_ostinato.py_docs.md": {
+      "sha256": "5ff372c6a22c5330b8e744f4cd15fa6736d540c819771df155bf2a024858e965",
+      "size": 6177,
+      "words": 532
+    },
+    "tests/test_gpu_aampdist.py_kw.md": {
+      "sha256": "887d045a8fe46f4b9007935819955b7330d18065523b814f45aae2781616e708",
+      "size": 68,
+      "words": 7
+    },
+    "tests/test_aampdist.py_docs.md": {
+      "sha256": "ed6a23710d8c4dd983d1de6699f6a53b35aa405e85327e935d15d745a755fe86",
+      "size": 3540,
+      "words": 307
+    },
+    "tests/test_mstumped.py_docs.md": {
+      "sha256": "c5bf351cdd64aff3410ea6063c36e76f000469ada87fd565012e7aeea6d368a5",
+      "size": 8762,
+      "words": 721
+    },
+    "tests/test_scraamp.py_kw.md": {
+      "sha256": "14489afb9f6a187ee6cf30610d153e50ac2cba8781e195e99545407eef952c30",
+      "size": 1108,
+      "words": 65
+    },
+    "tests/test_stamp.py_docs.md": {
+      "sha256": "db756c84ea5de147a35f55470218473ea77c2b1d9cffeb047286009e78c3e735",
+      "size": 9119,
+      "words": 645
+    },
+    "tests/test_mpdist.py_kw.md": {
+      "sha256": "270fc2932c7f45f47053c7ef978aceaa8b89e3a2b325078dac56fa388aee1ce3",
+      "size": 296,
+      "words": 27
+    },
+    "tests/test_aamp_ostinato.py_kw.md": {
+      "sha256": "15562ff9bba0add3f0d8ee8996bf759adcbf30fdf0731807cf3f7ce4ab5cb8dc",
+      "size": 338,
+      "words": 23
+    },
+    "tests/test_scraamp.py_docs.md": {
+      "sha256": "b0d910238c6e22701c75459ee9d10c484ab5f07c32014fdd99ceb1e33a4d7d05",
+      "size": 29418,
+      "words": 2238
+    },
+    "tests/test_aampdist_snippets.py_kw.md": {
+      "sha256": "6eeacfc8ea7625ac719f77f13536ffe8698b6106246198327d19ea299b76bee4",
+      "size": 139,
+      "words": 11
+    },
+    "tests/test_stump.py_docs.md": {
+      "sha256": "4d657ba1b1cab7c1fa7dfc703ab63733367d9cd602518c2ed0f3ce759ded3d66",
+      "size": 11155,
+      "words": 883
+    },
+    "tests/test_scrump.py_kw.md": {
+      "sha256": "34ca96a32bdac385c1b8f6e1e59c43c6df95131c8bc5836654d133e71606e519",
+      "size": 1267,
+      "words": 73
+    },
+    "tests/test_mmparray.py_kw.md": {
+      "sha256": "ecab66a6b2fa5b35ee3c37c3084e833732b2b9db3b2f7231f5e502c335bd0ce5",
+      "size": 89,
+      "words": 9
+    },
+    "tests/test_stomp.py_kw.md": {
+      "sha256": "545386e1dc45c990669d9e3d0fbe511dca197600187656ec7cb089145e054eef",
+      "size": 244,
+      "words": 19
+    },
+    "tests/test_gpu_stump.py_docs.md": {
+      "sha256": "75fa22964ecc68d9ff0666d450a57eae509a890ae23ce92dbbaa6e9c2d08a540",
+      "size": 16949,
+      "words": 1231
+    },
+    "tests/test_gpu_stimp.py_kw.md": {
+      "sha256": "5f67f70bd6aa7004d25aef7479a11734f365be71b23bf9101e123f40bae20424",
+      "size": 95,
+      "words": 9
+    },
+    "tests/test_scrump.py_docs.md": {
+      "sha256": "c54bce74dc9a5a247599c1b43664a9f83c6a2cce24169aa0e792ef897c171425",
+      "size": 34390,
+      "words": 2705
+    },
+    "tests/test_maamp.py_kw.md": {
+      "sha256": "e6b73736b84501100ac566f54d93646a3c19b7450ca7e52c7e097957857a4252",
+      "size": 653,
+      "words": 47
+    },
+    "tests/test_aamp_ostinato.py_docs.md": {
+      "sha256": "209b13384272062fd02173965697f4f6085b50ce8ea3aad0bd68bf1d088b5f6f",
+      "size": 7310,
+      "words": 723
+    },
+    "tests/test_ray.py_kw.md": {
+      "sha256": "d0d1bbdf5ca926cc14db635de6d38415621f380e88cccd255db3027e607d0b63",
+      "size": 192,
+      "words": 19
+    },
+    "tests/test_stumpi.py_kw.md": {
+      "sha256": "a257ef88f021260fa2056404c1aad037fff6fc3a27c67b4899116569f9cd5673",
+      "size": 710,
+      "words": 39
+    },
+    "tests/test_aamp.py_docs.md": {
+      "sha256": "dda6e4a371701f9e9712cbbb95f658089157065155f5a24e93009a1414c16ef3",
+      "size": 9433,
+      "words": 767
+    },
+    "tests/test_ostinato.py_docs.md": {
+      "sha256": "78bb6813fddca28213cdc5b3bb32a8a55eda7199438d549344062acf4285c21b",
+      "size": 8948,
+      "words": 846
+    },
+    "tests/test_precision.py_kw.md": {
+      "sha256": "d076347fe699d55ddcd98a74cea328a3a52bd9773ec14595b10dab21e090ea9e",
+      "size": 184,
+      "words": 15
+    },
+    "tests/test_gpu_aamp_ostinato.py_kw.md": {
+      "sha256": "8ba5106456f8e5e8ad0fd5c10e9e698602283f39568e812d852a54f62d75ab54",
+      "size": 186,
+      "words": 13
+    },
+    "tests/naive.py_docs.md": {
+      "sha256": "de95b963350d520950bdae989daa7ca4330253d2edf20f69284c4f1094b34fd2",
+      "size": 76266,
+      "words": 8453
+    },
+    "tests/test_core.py_docs.md": {
+      "sha256": "77356075e3aa5b3a16d5a149d3acad39f3f37b3879a5225c1617f3538f8ef825",
+      "size": 60009,
+      "words": 5753
+    },
+    "tests/test_aampi.py_kw.md": {
+      "sha256": "eb0ea033ee1ceb75ac42e4520814c8f75c818546e300354958a7282ab49c0892",
+      "size": 716,
+      "words": 39
+    },
+    "stumpy/stump.py_kw.md": {
+      "sha256": "969ce7315d45fe8981c5545fc3cc5f7d1e7315cc78af314bf70bbe6ea603bc33",
+      "size": 73,
+      "words": 11
+    },
+    "stumpy/core.py_docs.md": {
+      "sha256": "838fa24430c325a75b44a7b8e2a71d5526988fbdcb2891c2742dd842561f6177",
+      "size": 137118,
+      "words": 16620
+    },
+    "stumpy/gpu_ostinato.py_kw.md": {
+      "sha256": "b670a2eb18a2bc0a5d5b1049ca2d45d4e0548dc29a1a0a858802b74fe72ecfd4",
+      "size": 58,
+      "words": 7
+    },
+    "stumpy/aampi.py_docs.md": {
+      "sha256": "ac36ba17b2ebd71c0e23d106298f9d6db16e29dd169e0792236a7469ad2abd59",
+      "size": 12833,
+      "words": 1459
+    },
+    "stumpy/snippets.py_docs.md": {
+      "sha256": "e8977ecbecbaef277b0b187a4db9ab94c3707b7ac54d1058b846d024203a35bf",
+      "size": 12771,
+      "words": 1503
+    },
+    "stumpy/aamp_mmotifs.py_docs.md": {
+      "sha256": "380eb40c0deff13940ffb16b029828fe79e4b0d83ac5c3b5dd88c934f1239dae",
+      "size": 6684,
+      "words": 755
+    },
+    "stumpy/stamp.py_kw.md": {
+      "sha256": "b74a38793fc200b6c8bc75d108cc524386b092906b8b49437b009ae2e9096e69",
+      "size": 55,
+      "words": 9
+    },
+    "stumpy/scraamp.py_kw.md": {
+      "sha256": "454db66583b9a9e2714925fcd62ce7a6026f9f85226096c36f00cfb1d60af50a",
+      "size": 166,
+      "words": 27
+    },
+    "stumpy/doc.md": {
+      "sha256": "e2a1173f5b3d7468e0c945fcf4953cb0bbc9519326debdd51e03176bf668813c",
+      "size": 501,
+      "words": 67
+    },
+    "stumpy/stimp.py_kw.md": {
+      "sha256": "c2de18cae1be8800f6c28a3ae402b3ceb71300f8c3b600573ba7853a44f649db",
+      "size": 154,
+      "words": 29
+    },
+    "stumpy/maamped.py_kw.md": {
+      "sha256": "ef626c44b6ab677f06a6def7c1e9f5f5d94b35ed94d3e79e894661851c486cd3",
+      "size": 79,
+      "words": 11
+    },
+    "stumpy/gpu_aamp_ostinato.py_docs.md": {
+      "sha256": "6ea51ea1a3fd34696676766fcea656d36fe2d27b99a84cc070f48129bcebf743",
+      "size": 3773,
+      "words": 469
+    },
+    "stumpy/floss.py_docs.md": {
+      "sha256": "79c9e6969bcd4cbe3012ad8c9ed15a1e0b0ddffa2006e0152cdb51a79e4f933b",
+      "size": 26710,
+      "words": 3164
+    },
+    "stumpy/aamp.py_docs.md": {
+      "sha256": "9b6d87cc9eb494e6e2ab414674c573072820c25a8fda4f2b7315f87e6902a81a",
+      "size": 14614,
+      "words": 1702
+    },
+    "stumpy/aampi.py_kw.md": {
+      "sha256": "faff6c6530caa3a1a452f0801a294a96e0d030986a2680961e1d48ceb4963cc7",
+      "size": 127,
+      "words": 25
+    },
+    "stumpy/mpdist.py_docs.md": {
+      "sha256": "e11e96284f052e807c9dc1fc5f5c8adade797db927864c496a0c700372967e6f",
+      "size": 14077,
+      "words": 1719
+    },
+    "stumpy/gpu_stump.py_kw.md": {
+      "sha256": "01fa27222d8acf61ef6bf9c8ea09c8fc8497725f30f432e702e54274230df975",
+      "size": 97,
+      "words": 11
+    },
+    "stumpy/fastmath.py_kw.md": {
+      "sha256": "9e8e6c7e3eee6badf8ef9273a3e9676432b3133bb37824a68ba984e150dd2505",
+      "size": 68,
+      "words": 11
+    },
+    "stumpy/gpu_aamp_stimp.py_docs.md": {
+      "sha256": "eee3ff53173d6e5aac2bdff25e8bbfe58655dc2fafe617b8e5ee5536ea47c2b3",
+      "size": 4091,
+      "words": 505
+    },
+    "stumpy/stimp.py_docs.md": {
+      "sha256": "1042a6f99415d25b4e8f3b30fd95df0acf305c35b082d01fff699f6aa62a09e3",
+      "size": 27214,
+      "words": 3079
+    },
+    "stumpy/aamp_stimp.py_docs.md": {
+      "sha256": "edc2e72daefc596c3a4a3fd751a5ea704ce06233eab043cb4c2de76565022980",
+      "size": 20638,
+      "words": 2389
+    },
+    "stumpy/ostinato.py_docs.md": {
+      "sha256": "d74e1da7a82f6ae1ee130346046edf2b9a6da2a20f03a0dc16a2e9b72ce181c9",
+      "size": 18715,
+      "words": 2156
+    },
+    "stumpy/__init__.py_kw.md": {
+      "sha256": "02cd119ae538005ebe9c9210b0f4cf0d5ec8e6a271ad8379c6845c3220c10a6f",
+      "size": 53,
+      "words": 7
+    },
+    "stumpy/aamp.py_kw.md": {
+      "sha256": "dd4acdc18146d8991fd9b553a58488991e45bd7b173aaa2e413eedaa382421a7",
+      "size": 70,
+      "words": 11
+    },
+    "stumpy/fastmath.py_docs.md": {
+      "sha256": "3d3a22483b9e22c849155305ffa6c5c2f841b36475328a465e4881890f71658a",
+      "size": 2227,
+      "words": 251
+    },
+    "stumpy/stumped.py_docs.md": {
+      "sha256": "609e490f753c8a74c72acd5c3e61c60d607ec922de4d1b760dd93e828426b854",
+      "size": 24366,
+      "words": 2789
+    },
+    "stumpy/cache.py_docs.md": {
+      "sha256": "be01bcac9c075e8143e8375c42db95bf114712eb2077568f8dd8042817e4eb73",
+      "size": 7916,
+      "words": 844
+    },
+    "stumpy/snippets.py_kw.md": {
+      "sha256": "046c350daeb8b3b571f98fd6b2ead10f101a7e6cb04ffff3d0341c6645991ec6",
+      "size": 70,
+      "words": 9
+    },
+    "stumpy/maamp.py_kw.md": {
+      "sha256": "0d664584db6a9b226cb87ecd483250d5a41d7924c4830bfd847d5467f09fd812",
+      "size": 260,
+      "words": 27
+    },
+    "stumpy/gpu_mpdist.py_docs.md": {
+      "sha256": "f846aff6dfa65c8cfba2c43318ba73ddc0ac92a839dd82d873ba8e269f2cb4ad",
+      "size": 5364,
+      "words": 663
+    },
+    "stumpy/core.py_kw.md": {
+      "sha256": "0042726a5ca0b0e0e8f84dc7b3b8764d3d9ef06421db34a994c7cac6999d335d",
+      "size": 2161,
+      "words": 209
+    },
+    "stumpy/mmparray.py_docs.md": {
+      "sha256": "41288f68bc95641f5dc9bdb219ebffd0b9ed388387f10f8cca488911d9bc3a2f",
+      "size": 207,
+      "words": 24
+    },
+    "stumpy/mparray.py_kw.md": {
+      "sha256": "058a1eac70533d23e50909b011fc5be0c4263d0d1b74be4b37f95bf11fccebb1",
+      "size": 178,
+      "words": 35
+    },
+    "stumpy/aamp_ostinato.py_docs.md": {
+      "sha256": "52e5d14ccd00b38a5686cfe2f3e004231ed39772e664e1914e603a62871b345b",
+      "size": 14827,
+      "words": 1803
+    },
+    "stumpy/chains.py_docs.md": {
+      "sha256": "95c6862b80e5684f5d2675b2136001dc91ab1aa02548379de08836facc7b138c",
+      "size": 4486,
+      "words": 572
+    },
+    "stumpy/motifs.py_kw.md": {
+      "sha256": "871532a1d5bbe99d2be0b52ca77ac9fd535023030f8cc4745f1f9ed236364338",
+      "size": 64,
+      "words": 11
+    },
+    "stumpy/gpu_aamp.py_docs.md": {
+      "sha256": "39f0dc8536bac983492b118a8a78e3fd1d3a51cace1efefb5850c26b0d1cfd48",
+      "size": 24392,
+      "words": 2521
+    },
+    "stumpy/floss.py_kw.md": {
+      "sha256": "a928e16e1c1e29f8f6e417da35d8c4ce327da0ee0da485f341c982eff74f925f",
+      "size": 134,
+      "words": 31
+    },
+    "stumpy/gpu_aamp_ostinato.py_kw.md": {
+      "sha256": "65ed8f1435cab996870046b58488972a925499d0bf967a7758c438e40ab967d5",
+      "size": 68,
+      "words": 7
+    },
+    "stumpy/aampdist.py_docs.md": {
+      "sha256": "e8e4c7b12cb5ed1cb82d0a80ddab42c94cc6ee288e4eec36b288354f72d74397",
+      "size": 7167,
+      "words": 946
+    },
+    "stumpy/stump.py_docs.md": {
+      "sha256": "d4b173a02f2888586562d6e8d273cf89c40c8809f9f6ddcaac54db516cad5aac",
+      "size": 26822,
+      "words": 3154
+    },
+    "stumpy/mmotifs.py_docs.md": {
+      "sha256": "7f812e2fcf5404d529447b3b406f52c40a404451b2b8b25929b6abd0c9a660f1",
+      "size": 9732,
+      "words": 1103
+    },
+    "stumpy/aamp_mmotifs.py_kw.md": {
+      "sha256": "81d779fbdf5b4c525b432fd04ab8b52ecc9c33058912b5dbc40b08e10f4a4aa8",
+      "size": 58,
+      "words": 7
+    },
+    "stumpy/sub.md": {
+      "sha256": "a18bc13a9f5937e5e040fe3d6c8031439696d94c81880ba8ba34d88e4d77f03a",
+      "size": 8765,
+      "words": 1386
+    },
+    "stumpy/aampdist.py_kw.md": {
+      "sha256": "b62b51998239c20b784bf828c4bee4a846ba03b8b1ce53da81edb8f71fab8ed0",
+      "size": 80,
+      "words": 11
+    },
+    "stumpy/stamp.py_docs.md": {
+      "sha256": "4aff36e4ece525ebde007e0a695d1ade359a3a7e15f9769512a405103cd16589",
+      "size": 8353,
+      "words": 994
+    },
+    "stumpy/cache.py_kw.md": {
+      "sha256": "b20e236cd574b040e1746657d0fd6a2636727b254cb1678842f7900b82305105",
+      "size": 121,
+      "words": 21
+    },
+    "stumpy/scrump.py_kw.md": {
+      "sha256": "f295efa76c16e1a0562f4d21d892cdad58986178cd6105aac6fdf4101bd784b9",
+      "size": 185,
+      "words": 33
+    },
+    "stumpy/index.md": {
+      "sha256": "47bc38bb85e250342a92194436a0ef1bc711afba283df7db7b5e92514fe30a04",
+      "size": 1765,
+      "words": 99
+    },
+    "stumpy/stumpi.py_kw.md": {
+      "sha256": "921df2e33b5f1f2ad3e45b7439b4953bcf5f8cd05568ce39ccc47dc0b8700d50",
+      "size": 153,
+      "words": 31
+    },
+    "stumpy/mstumped.py_kw.md": {
+      "sha256": "0ce7696078510007d30f8705eda47f54ce15eeb7fbb8cdb56af3506e27232ce7",
+      "size": 83,
+      "words": 11
+    },
+    "stumpy/gpu_ostinato.py_docs.md": {
+      "sha256": "d188bfe1c1acfaeff2fd0a38d771d3f896a73d60f4fa75d468af6e4e53740cad",
+      "size": 5357,
+      "words": 642
+    },
+    "stumpy/gpu_stump.py_docs.md": {
+      "sha256": "b0a92837de2e7adf2696daeb860f8504395b77994b52af4387ae93f935f2e7af",
+      "size": 30273,
+      "words": 3246
+    },
+    "stumpy/gpu_aamp.py_kw.md": {
+      "sha256": "db73107e248d6d567099ee19e03fbfde553c0703c24c401f2a295b007f2f323e",
+      "size": 94,
+      "words": 11
+    },
+    "stumpy/ostinato.py_kw.md": {
+      "sha256": "67c3fc5862c9402bae991c03d8f499665920c9b7c74ef28dd20749b92783a3d5",
+      "size": 131,
+      "words": 15
+    },
+    "stumpy/gpu_aamp_stimp.py_kw.md": {
+      "sha256": "2279a7c57e6a4bc46c7066ccc2ea05f951b19d707bbd9c129a0170104093efd1",
+      "size": 73,
+      "words": 9
+    },
+    "stumpy/mparray.py_docs.md": {
+      "sha256": "88867700dfee7d2261c2575b4d149b86a43821095b133b5da155086095d8029d",
+      "size": 5064,
+      "words": 566
+    },
+    "stumpy/maamp.py_docs.md": {
+      "sha256": "6b049001f9d860be6ad93cc8be9aebd229ebf98f9b01aa726945a742fcf6dffb",
+      "size": 31026,
+      "words": 3584
+    },
+    "stumpy/config.py_docs.md": {
+      "sha256": "efaebe3a535715a539c36de9d4d03c3b0beffb2223d3bb5e608f3acadd49a734",
+      "size": 2896,
+      "words": 259
+    },
+    "stumpy/maamped.py_docs.md": {
+      "sha256": "4119974238da0af8cba43a7391ab004acf69ecb3b05946394eba374691e91d5c",
+      "size": 13666,
+      "words": 1540
+    },
+    "stumpy/mpdist.py_kw.md": {
+      "sha256": "18e7a8b16dfa96441506acf288d59dccaf9577cfd9ec878837b5b45a90390c78",
+      "size": 72,
+      "words": 11
+    },
+    "stumpy/gpu_mpdist.py_kw.md": {
+      "sha256": "da22953ce2e4ef37ede50f1a880b27c78df52dc3f8e96c61679c25512ef08567",
+      "size": 54,
+      "words": 7
+    },
+    "stumpy/aamped.py_docs.md": {
+      "sha256": "68c49d00f478a77b010c863d61ab28c4c8c8f225554319d5b123d275adb3c47a",
+      "size": 15057,
+      "words": 1847
+    },
+    "stumpy/aamped.py_kw.md": {
+      "sha256": "16647cc5cf66fe301892049f090f27752bb6e96c9efd79074b1cd981c12ddbb1",
+      "size": 75,
+      "words": 11
+    },
+    "stumpy/aampdist_snippets.py_kw.md": {
+      "sha256": "30515308958ee291565ff1ef3f78aaf4b989e5941abdf30044ff1bcf688de388",
+      "size": 97,
+      "words": 9
+    },
+    "stumpy/mstumped.py_docs.md": {
+      "sha256": "cbbd6f0130cd223239641c2fb5d6439bb7130b6dbe8fcbc85f48f126b78cb8df",
+      "size": 17491,
+      "words": 1938
+    },
+    "stumpy/aamp_motifs.py_docs.md": {
+      "sha256": "79b1a299afe10ff0c00b54247c2ce0f3662e096a0b751b1662e731e30c9900e8",
+      "size": 15696,
+      "words": 1992
+    },
+    "stumpy/gpu_stimp.py_kw.md": {
+      "sha256": "2457b0758544276902a47a11286525c92c0a1870c12476d8db95a584aeb84e0a",
+      "size": 68,
+      "words": 11
+    },
+    "stumpy/mstump.py_kw.md": {
+      "sha256": "e8f89dc6c4aae3f61b9045561f25840541dc6e721bbcbdc0cd79cb9372003093",
+      "size": 232,
+      "words": 29
+    },
+    "stumpy/mstump.py_docs.md": {
+      "sha256": "7f580cd41b33989bb5dbfee2011bc9227e336d9cfccbe522e25b8dd6bd746c75",
+      "size": 41041,
+      "words": 4721
+    },
+    "stumpy/stumpi.py_docs.md": {
+      "sha256": "269732b0bd9d4962e1161e12135b93c5730592a5e72d6038aba99b50d191e866",
+      "size": 17995,
+      "words": 1950
+    },
+    "stumpy/mmparray.py_kw.md": {
+      "sha256": "3bb6f61e184e60051257450681417b98cc78548b7a02aa29ccc06bb0e3fa29a8",
+      "size": 39,
+      "words": 5
+    },
+    "stumpy/gpu_aampdist.py_docs.md": {
+      "sha256": "58b0383040b86ce7634b70dca64e73a989b18d40362964a77747a091b6361a13",
+      "size": 2741,
+      "words": 376
+    },
+    "stumpy/scrump.py_docs.md": {
+      "sha256": "aede00ae48aa931ec3d97e5d2bda0543a180245c5f80a09e2433f7977274a280",
+      "size": 39345,
+      "words": 4271
+    },
+    "stumpy/__init__.py_docs.md": {
+      "sha256": "5b15749ffdfa2a0bba216f39a0e116785d2ae3771a2b4bf96bc90e47cf87dd90",
+      "size": 8451,
+      "words": 949
+    },
+    "stumpy/chains.py_kw.md": {
+      "sha256": "bd38ee0f9a4468889792906716a9aa9eb4dcaf81722f61e33e9526ba56ef0ad3",
+      "size": 51,
+      "words": 9
+    },
+    "stumpy/motifs.py_docs.md": {
+      "sha256": "a818e0f38bfc681d02eb74af7141e5b165d5cee1b54ba8b1c2347635ae3646c4",
+      "size": 23168,
+      "words": 2805
+    },
+    "stumpy/gpu_aampdist.py_kw.md": {
+      "sha256": "7fcdcbce5af66f748009f59d0298d1aeb69f677c447b370532a02216b3fbacba",
+      "size": 58,
+      "words": 7
+    },
+    "stumpy/stomp.py_kw.md": {
+      "sha256": "1d9439ce3b7b5824ff2b3e0064dd62414bbcf25e6890605170d53545ffe48d00",
+      "size": 45,
+      "words": 7
+    },
+    "stumpy/mmotifs.py_kw.md": {
+      "sha256": "4804221ce6c6d2cb4316aeba5ddb8d600cf8067aa096a130fcb688e32d72eb3f",
+      "size": 48,
+      "words": 7
+    },
+    "stumpy/aamp_motifs.py_kw.md": {
+      "sha256": "22db17b9014d78609d9b769becdcc0f810384b98b44fa5c2afbb04f009f1c111",
+      "size": 84,
+      "words": 11
+    },
+    "stumpy/gpu_stimp.py_docs.md": {
+      "sha256": "7930a8021c4f4a58fa9cf7f951fab8a17a07408f1de9a96844064d8fc7a32b3a",
+      "size": 7082,
+      "words": 836
+    },
+    "stumpy/scraamp.py_docs.md": {
+      "sha256": "682eba8b223c4c8e07c60c364442b2fe7b8f14be785a3e6e7034ba06fa07c884",
+      "size": 28678,
+      "words": 3200
+    },
+    "stumpy/config.py_kw.md": {
+      "sha256": "a3f1be9abb1d8b15c244475eb011a5e42bc1fd5139f8e8850abc54a40c6af329",
+      "size": 46,
+      "words": 7
+    },
+    "stumpy/stomp.py_docs.md": {
+      "sha256": "94f15a7b535e1dd5bb37c5d066a907968770089e8670c8b1be8c7905e5a9ffe9",
+      "size": 6030,
+      "words": 714
+    },
+    "stumpy/aamp_ostinato.py_kw.md": {
+      "sha256": "c6cfa40970608c4bfe40c9c7f97e7a59c07b49568b8693c753a270805d7e5ff5",
+      "size": 161,
+      "words": 15
+    },
+    "stumpy/stumped.py_kw.md": {
+      "sha256": "81fd6aa5c91bcb7d9e27977da0c96473e3c437080df7f3f3d60a1ccfe4807426",
+      "size": 79,
+      "words": 11
+    },
+    "stumpy/aamp_stimp.py_kw.md": {
+      "sha256": "8f1e20ae999866ff3dda1c9d757c5e09da9f4968fb070b74756e904d17ab0bb2",
+      "size": 169,
+      "words": 27
+    },
+    "stumpy/aampdist_snippets.py_docs.md": {
+      "sha256": "36093b67af0de3b3543b85dc07e268a6e02574113343b43b6d8523b34bf72887",
+      "size": 9358,
+      "words": 1142
+    }
+  }
+}

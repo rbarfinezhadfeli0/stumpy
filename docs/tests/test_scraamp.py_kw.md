@@ -1,0 +1,34 @@
+# Keywords: test_scraamp.py
+
+**Total:** 30
+
+- test_prescraamp_A_B_join
+- test_prescraamp_A_B_join_KNN
+- test_prescraamp_A_B_join_larger_window
+- test_prescraamp_A_B_join_larger_window_m_5_k_5
+- test_prescraamp_A_B_join_swap
+- test_prescraamp_self_join
+- test_prescraamp_self_join_KNN
+- test_prescraamp_self_join_larger_window
+- test_prescraamp_self_join_larger_window_m_5_k_5
+- test_scraamp_A_B_join
+- test_scraamp_A_B_join_KNN
+- test_scraamp_A_B_join_full
+- test_scraamp_A_B_join_full_swap
+- test_scraamp_A_B_join_swap
+- test_scraamp_constant_subsequence_self_join
+- test_scraamp_identical_subsequence_self_join
+- test_scraamp_int_input
+- test_scraamp_nan_inf_self_join
+- test_scraamp_nan_zero_mean_self_join
+- test_scraamp_plus_plus_A_B_join
+- test_scraamp_plus_plus_A_B_join_full
+- test_scraamp_plus_plus_A_B_join_full_swap
+- test_scraamp_plus_plus_self_join
+- test_scraamp_plus_plus_self_join_KNN
+- test_scraamp_plus_plus_self_join_full
+- test_scraamp_self_join
+- test_scraamp_self_join_KNN
+- test_scraamp_self_join_full
+- test_scraamp_self_join_full_larger_window
+- test_scraamp_self_join_larger_window

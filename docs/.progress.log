@@ -1,0 +1,171 @@
+# Documentation Generation Progress Log
+# Started: 2025-11-15
+# Repository: stumpy
+# Commit: 423c679fdfcdd547744d2b9a2aed7565124fd6e1
+
+2025-11-15T09:44:23.894058 - Starting file processing
+2025-11-15T09:44:23.902434 - PROCESSED: .flake8
+2025-11-15T09:44:23.903410 - PROCESSED: .fossa.yml
+2025-11-15T09:44:23.904746 - PROCESSED: .gitattributes
+2025-11-15T09:44:23.905688 - PROCESSED: .gitignore
+2025-11-15T09:44:23.906504 - PROCESSED: .readthedocs.yml
+2025-11-15T09:44:23.942864 - PROCESSED: CHANGELOG.md
+2025-11-15T09:44:23.944161 - PROCESSED: CITATION.bib
+2025-11-15T09:44:23.946747 - PROCESSED: CODE_OF_CONDUCT.md
+2025-11-15T09:44:23.948055 - PROCESSED: CONTRIBUTING.md
+2025-11-15T09:44:23.949330 - PROCESSED: LICENSE.txt
+2025-11-15T09:44:23.950167 - PROCESSED: MANIFEST.in
+2025-11-15T09:44:24.000345 - PROCESSED: README.rst
+2025-11-15T09:44:24.001186 - PROCESSED: codecov.yml
+2025-11-15T09:44:24.003167 - PROCESSED: conda.sh
+2025-11-15T09:44:24.005212 - PROCESSED: conftest.py
+2025-11-15T09:44:24.011404 - PROCESSED: docstring.py
+2025-11-15T09:44:24.012146 - PROCESSED: doctest.sh
+2025-11-15T09:44:24.012891 - PROCESSED: environment.yml
+2025-11-15T09:44:24.051599 - PROCESSED: fastmath.py
+2025-11-15T09:44:24.139577 - PROCESSED: generate_docs.py
+2025-11-15T09:44:24.156895 - PROCESSED: min_versions.py
+2025-11-15T09:44:24.158049 - PROCESSED: notebooks/README
+2025-11-15T09:44:25.891093 - PROCESSED: notebooks/Tutorial_AB_Joins.ipynb
+2025-11-15T09:44:32.489383 - PROCESSED: notebooks/Tutorial_Annotation_Vectors.ipynb
+2025-11-15T09:44:35.448337 - PROCESSED: notebooks/Tutorial_Consensus_Motif.ipynb
+2025-11-15T09:44:36.837429 - PROCESSED: notebooks/Tutorial_Fast_Approximate_Matrix_Profiles.ipynb
+2025-11-15T09:55:44.182883 - PROCESSED: .flake8
+2025-11-15T09:55:44.183844 - PROCESSED: .fossa.yml
+2025-11-15T09:55:44.184720 - PROCESSED: .gitattributes
+2025-11-15T09:55:44.185488 - PROCESSED: .gitignore
+2025-11-15T09:55:44.186332 - PROCESSED: .readthedocs.yml
+2025-11-15T09:55:44.187757 - PROCESSED: CHANGELOG.md
+2025-11-15T09:55:44.189020 - PROCESSED: CITATION.bib
+2025-11-15T09:55:44.190044 - PROCESSED: CODE_OF_CONDUCT.md
+2025-11-15T09:55:44.190975 - PROCESSED: CONTRIBUTING.md
+2025-11-15T09:55:44.191915 - PROCESSED: LICENSE.txt
+2025-11-15T09:55:44.192978 - PROCESSED: MANIFEST.in
+2025-11-15T09:55:44.193888 - PROCESSED: README.rst
+2025-11-15T09:55:44.194614 - PROCESSED: codecov.yml
+2025-11-15T09:55:44.195295 - PROCESSED: conda.sh
+2025-11-15T09:55:44.196369 - PROCESSED: conftest.py
+2025-11-15T09:55:44.197274 - PROCESSED: docstring.py
+2025-11-15T09:55:44.198038 - PROCESSED: doctest.sh
+2025-11-15T09:55:44.198782 - PROCESSED: environment.yml
+2025-11-15T09:55:44.199871 - PROCESSED: fastmath.py
+2025-11-15T09:55:44.201218 - PROCESSED: generate_docs.py
+2025-11-15T09:55:44.202211 - PROCESSED: min_versions.py
+2025-11-15T09:55:44.202964 - PROCESSED: notebooks/README
+2025-11-15T09:55:44.203183 - SKIPPED (symlink): notebooks/Tutorial_AB_Joins.ipynb
+2025-11-15T09:55:44.203410 - SKIPPED (symlink): notebooks/Tutorial_Annotation_Vectors.ipynb
+2025-11-15T09:55:44.203555 - SKIPPED (symlink): notebooks/Tutorial_Consensus_Motif.ipynb
+2025-11-15T09:55:44.203685 - SKIPPED (symlink): notebooks/Tutorial_Fast_Approximate_Matrix_Profiles.ipynb
+2025-11-15T09:55:44.203815 - SKIPPED (symlink): notebooks/Tutorial_Matrix_Profiles_For_Streaming_Data.ipynb
+2025-11-15T09:55:44.204059 - SKIPPED (symlink): notebooks/Tutorial_Multidimensional_Motif_Discovery.ipynb
+2025-11-15T09:55:44.204309 - SKIPPED (symlink): notebooks/Tutorial_Pattern_Matching.ipynb
+2025-11-15T09:55:44.204597 - SKIPPED (symlink): notebooks/Tutorial_STUMPY_Basics.ipynb
+2025-11-15T09:55:44.204878 - SKIPPED (symlink): notebooks/Tutorial_Semantic_Segmentation.ipynb
+2025-11-15T09:55:44.205139 - SKIPPED (symlink): notebooks/Tutorial_Shapelet_Discovery.ipynb
+2025-11-15T09:55:44.205360 - SKIPPED (symlink): notebooks/Tutorial_Time_Series_Chains.ipynb
+2025-11-15T09:55:44.205568 - SKIPPED (symlink): notebooks/stumpy.mplstyle
+2025-11-15T09:55:44.206417 - PROCESSED: numba.sh
+2025-11-15T09:55:44.207004 - PROCESSED (binary): paper/matrix_profile.jpeg
+2025-11-15T09:55:44.207911 - PROCESSED: paper/paper.bib
+2025-11-15T09:55:44.208746 - PROCESSED: paper/paper.md
+2025-11-15T09:55:44.209279 - PROCESSED (binary): paper/stumpy_logo_small.png
+2025-11-15T09:55:44.210042 - PROCESSED: pip.sh
+2025-11-15T09:55:44.211048 - PROCESSED: postBuild
+2025-11-15T09:55:44.212111 - PROCESSED: process_remaining_files.py
+2025-11-15T09:55:44.213072 - PROCESSED: pypi.sh
+2025-11-15T09:55:44.213972 - PROCESSED: pyproject.toml
+2025-11-15T09:55:44.214815 - PROCESSED: pytest.ini
+2025-11-15T09:55:44.215805 - PROCESSED: ray_python_version.py
+2025-11-15T09:55:44.216629 - PROCESSED: requirements.txt
+2025-11-15T09:55:44.217526 - PROCESSED: setup.sh
+2025-11-15T09:55:44.219082 - PROCESSED: stumpy/__init__.py
+2025-11-15T09:55:44.220392 - PROCESSED: stumpy/aamp.py
+2025-11-15T09:55:44.221433 - PROCESSED: stumpy/aamp_mmotifs.py
+2025-11-15T09:55:44.222861 - PROCESSED: stumpy/aamp_motifs.py
+2025-11-15T09:55:44.224078 - PROCESSED: stumpy/aamp_ostinato.py
+2025-11-15T09:55:44.225380 - PROCESSED: stumpy/aamp_stimp.py
+2025-11-15T09:55:44.226686 - PROCESSED: stumpy/aampdist.py
+2025-11-15T09:55:44.227953 - PROCESSED: stumpy/aampdist_snippets.py
+2025-11-15T09:55:44.229245 - PROCESSED: stumpy/aamped.py
+2025-11-15T09:55:44.230614 - PROCESSED: stumpy/aampi.py
+2025-11-15T09:55:44.231739 - PROCESSED: stumpy/cache.py
+2025-11-15T09:55:44.232866 - PROCESSED: stumpy/chains.py
+2025-11-15T09:55:44.233770 - PROCESSED: stumpy/config.py
+2025-11-15T09:55:44.241569 - PROCESSED: stumpy/core.py
+2025-11-15T09:55:44.242661 - PROCESSED: stumpy/fastmath.py
+2025-11-15T09:55:44.244672 - PROCESSED: stumpy/floss.py
+2025-11-15T09:55:44.246161 - PROCESSED: stumpy/gpu_aamp.py
+2025-11-15T09:55:44.247293 - PROCESSED: stumpy/gpu_aamp_ostinato.py
+2025-11-15T09:55:44.248267 - PROCESSED: stumpy/gpu_aamp_stimp.py
+2025-11-15T09:55:44.249194 - PROCESSED: stumpy/gpu_aampdist.py
+2025-11-15T09:55:44.250284 - PROCESSED: stumpy/gpu_mpdist.py
+2025-11-15T09:55:44.251330 - PROCESSED: stumpy/gpu_ostinato.py
+2025-11-15T09:55:44.252408 - PROCESSED: stumpy/gpu_stimp.py
+2025-11-15T09:55:44.254396 - PROCESSED: stumpy/gpu_stump.py
+2025-11-15T09:55:44.255953 - PROCESSED: stumpy/maamp.py
+2025-11-15T09:55:44.257189 - PROCESSED: stumpy/maamped.py
+2025-11-15T09:55:44.258733 - PROCESSED: stumpy/mmotifs.py
+2025-11-15T09:55:44.259738 - PROCESSED: stumpy/mmparray.py
+2025-11-15T09:55:44.261553 - PROCESSED: stumpy/motifs.py
+2025-11-15T09:55:44.262530 - PROCESSED: stumpy/mparray.py
+2025-11-15T09:55:44.263892 - PROCESSED: stumpy/mpdist.py
+2025-11-15T09:55:44.266421 - PROCESSED: stumpy/mstump.py
+2025-11-15T09:55:44.268037 - PROCESSED: stumpy/mstumped.py
+2025-11-15T09:55:44.269626 - PROCESSED: stumpy/ostinato.py
+2025-11-15T09:55:44.271137 - PROCESSED: stumpy/scraamp.py
+2025-11-15T09:55:44.273476 - PROCESSED: stumpy/scrump.py
+2025-11-15T09:55:44.274826 - PROCESSED: stumpy/snippets.py
+2025-11-15T09:55:44.276059 - PROCESSED: stumpy/stamp.py
+2025-11-15T09:55:44.277507 - PROCESSED: stumpy/stimp.py
+2025-11-15T09:55:44.278632 - PROCESSED: stumpy/stomp.py
+2025-11-15T09:55:44.280573 - PROCESSED: stumpy/stump.py
+2025-11-15T09:55:44.282270 - PROCESSED: stumpy/stumped.py
+2025-11-15T09:55:44.283808 - PROCESSED: stumpy/stumpi.py
+2025-11-15T09:55:44.284641 - PROCESSED: test.sh
+2025-11-15T09:55:44.288874 - PROCESSED: tests/naive.py
+2025-11-15T09:55:44.290195 - PROCESSED: tests/test_aamp.py
+2025-11-15T09:55:44.291781 - PROCESSED: tests/test_aamp_mmotifs.py
+2025-11-15T09:55:44.293136 - PROCESSED: tests/test_aamp_motifs.py
+2025-11-15T09:55:44.294224 - PROCESSED: tests/test_aamp_ostinato.py
+2025-11-15T09:55:44.295282 - PROCESSED: tests/test_aamp_stimp.py
+2025-11-15T09:55:44.296398 - PROCESSED: tests/test_aampdist.py
+2025-11-15T09:55:44.297376 - PROCESSED: tests/test_aampdist_snippets.py
+2025-11-15T09:55:44.298896 - PROCESSED: tests/test_aamped.py
+2025-11-15T09:55:44.300659 - PROCESSED: tests/test_aampi.py
+2025-11-15T09:55:44.301672 - PROCESSED: tests/test_cache.py
+2025-11-15T09:55:44.302567 - PROCESSED: tests/test_chains.py
+2025-11-15T09:55:44.303568 - PROCESSED: tests/test_config.py
+2025-11-15T09:55:44.306952 - PROCESSED: tests/test_core.py
+2025-11-15T09:55:44.307933 - PROCESSED: tests/test_fastmath.py
+2025-11-15T09:55:44.309203 - PROCESSED: tests/test_floss.py
+2025-11-15T09:55:44.310455 - PROCESSED: tests/test_gpu_aamp.py
+2025-11-15T09:55:44.311416 - PROCESSED: tests/test_gpu_aamp_ostinato.py
+2025-11-15T09:55:44.312244 - PROCESSED: tests/test_gpu_aamp_stimp.py
+2025-11-15T09:55:44.313164 - PROCESSED: tests/test_gpu_aampdist.py
+2025-11-15T09:55:44.314040 - PROCESSED: tests/test_gpu_mpdist.py
+2025-11-15T09:55:44.314997 - PROCESSED: tests/test_gpu_ostinato.py
+2025-11-15T09:55:44.315969 - PROCESSED: tests/test_gpu_stimp.py
+2025-11-15T09:55:44.317158 - PROCESSED: tests/test_gpu_stump.py
+2025-11-15T09:55:44.318285 - PROCESSED: tests/test_maamp.py
+2025-11-15T09:55:44.319401 - PROCESSED: tests/test_maamped.py
+2025-11-15T09:55:44.320379 - PROCESSED: tests/test_mmotifs.py
+2025-11-15T09:55:44.321240 - PROCESSED: tests/test_mmparray.py
+2025-11-15T09:55:44.322827 - PROCESSED: tests/test_motifs.py
+2025-11-15T09:55:44.323779 - PROCESSED: tests/test_mparray.py
+2025-11-15T09:55:44.324866 - PROCESSED: tests/test_mpdist.py
+2025-11-15T09:55:44.326454 - PROCESSED: tests/test_mstump.py
+2025-11-15T09:55:44.327524 - PROCESSED: tests/test_mstumped.py
+2025-11-15T09:55:44.328934 - PROCESSED: tests/test_non_normalized_decorator.py
+2025-11-15T09:55:44.330005 - PROCESSED: tests/test_ostinato.py
+2025-11-15T09:55:44.331059 - PROCESSED: tests/test_precision.py
+2025-11-15T09:55:44.332101 - PROCESSED: tests/test_ray.py
+2025-11-15T09:55:44.333593 - PROCESSED: tests/test_scraamp.py
+2025-11-15T09:55:44.335142 - PROCESSED: tests/test_scrump.py
+2025-11-15T09:55:44.336121 - PROCESSED: tests/test_snippets.py
+2025-11-15T09:55:44.337293 - PROCESSED: tests/test_stamp.py
+2025-11-15T09:55:44.338344 - PROCESSED: tests/test_stimp.py
+2025-11-15T09:55:44.339374 - PROCESSED: tests/test_stomp.py
+2025-11-15T09:55:44.340445 - PROCESSED: tests/test_stump.py
+2025-11-15T09:55:44.342053 - PROCESSED: tests/test_stumped.py
+2025-11-15T09:55:44.343753 - PROCESSED: tests/test_stumpi.py
+2025-11-15T09:55:44.344555 - PROCESSED: whitelist.txt

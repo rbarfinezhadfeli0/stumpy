@@ -1,0 +1,21 @@
+# Keywords: test_aampi.py
+
+**Total:** 17
+
+- test_aampi_constant_subsequence_self_join
+- test_aampi_constant_subsequence_self_join_egress
+- test_aampi_identical_subsequence_self_join
+- test_aampi_identical_subsequence_self_join_egress
+- test_aampi_init_nan_inf_self_join
+- test_aampi_init_nan_inf_self_join_egress
+- test_aampi_int_input
+- test_aampi_profile_index_match
+- test_aampi_self_join
+- test_aampi_self_join_KNN
+- test_aampi_self_join_egress
+- test_aampi_self_join_egress_KNN
+- test_aampi_self_join_egress_passing_mp
+- test_aampi_stream_nan_inf_self_join
+- test_aampi_stream_nan_inf_self_join_egress
+- test_aampi_update_constant_subsequence_self_join
+- test_aampi_update_constant_subsequence_self_join_egress

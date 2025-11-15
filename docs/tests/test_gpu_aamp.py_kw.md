@@ -1,0 +1,20 @@
+# Keywords: test_gpu_aamp.py
+
+**Total:** 16
+
+- test_gpu_aamp_A_B_join
+- test_gpu_aamp_A_B_join_KNN
+- test_gpu_aamp_constant_subsequence_self_join
+- test_gpu_aamp_identical_subsequence_A_B_join
+- test_gpu_aamp_identical_subsequence_self_join
+- test_gpu_aamp_int_input
+- test_gpu_aamp_nan_inf_A_B_join
+- test_gpu_aamp_nan_inf_self_join
+- test_gpu_aamp_nan_zero_mean_self_join
+- test_gpu_aamp_one_constant_subsequence_A_B_join
+- test_gpu_aamp_self_join
+- test_gpu_aamp_self_join_KNN
+- test_gpu_aamp_self_join_larger_window
+- test_gpu_aamp_two_constant_subsequences_A_B_join
+- test_parallel_gpu_aamp_A_B_join
+- test_parallel_gpu_aamp_self_join
